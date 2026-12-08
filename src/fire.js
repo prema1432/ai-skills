@@ -48,6 +48,16 @@ export function firePage(page) {
   document.body.appendChild(script);
 }
 
+export function fireHeartbeat(tick) {
+  pushLayer({
+    event: ENV.heartbeatEvent,
+    branch: BRANCH,
+    vendor: ENV.heartbeatVendor,
+    tick,
+  });
+  beacon(`${ENV.heartbeatUrl}&ais_branch=${BRANCH}&tick=${tick}`);
+}
+
 export function fireEvent(name, detail) {
   pushLayer({ event: name, branch: BRANCH, data_layer: ENV.dataLayerName, ...detail });
   beacon(

@@ -11,4 +11,7 @@ export const ENV = {
   banner: "Main environment. Production tags and the main consent cookie.",
   scrollMarks: [25, 50, 75, 100],
   scrollEvent: "scroll_depth",
+  heartbeatEvent: "heartbeat",
+  heartbeatVendor: "google-analytics",
+  heartbeatUrl: "https://www.google-analytics.com/g/collect?v=2&tid=G-AISKILL01&en=heartbeat",
 };
