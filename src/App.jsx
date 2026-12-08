@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { BRANCH, ENV, GTM_ID, SITE_LABEL } from "./branch";
-import { fireEvent, fireHeartbeat, firePage } from "./fire";
+import { fireEvent, fireHeartbeat, firePage, fireScroll } from "./fire";
 import { pageByPath, pages } from "./pages";
 
 const skillPages = pages.filter((page) => page.path.startsWith("/skills/"));
@@ -23,11 +23,10 @@ function Shell({ children }) {
       ENV.scrollMarks.forEach((mark) => {
         if (depth >= mark && !seen.has(mark)) {
           seen.add(mark);
-          fireEvent(ENV.scrollEvent, { percent: mark, cookie: ENV.cookieName });
+          fireScroll(mark);
         }
       });
     }
-    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
@@ -136,7 +135,7 @@ function Home() {
             <p>
               This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
               Data layer <code>{ENV.dataLayerName}</code>. Cookie <code>{ENV.cookieName}</code>.
-              Scroll tag <code>{ENV.scrollEvent}</code> at {ENV.scrollMarks.join(", ")}%.
+              Scroll tag <code>{ENV.scrollEvent}</code> via <code>{ENV.scrollVendor}</code> at {ENV.scrollMarks.join(", ")}%.
               Heartbeat <code>{ENV.heartbeatEvent}</code> via <code>{ENV.heartbeatVendor}</code> every 5 seconds.
             </p>
             <p>

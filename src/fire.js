@@ -48,6 +48,16 @@ export function firePage(page) {
   document.body.appendChild(script);
 }
 
+export function fireScroll(percent) {
+  pushLayer({
+    event: ENV.scrollEvent,
+    branch: BRANCH,
+    vendor: ENV.scrollVendor,
+    percent,
+  });
+  beacon(`${ENV.scrollUrl}&ais_branch=${BRANCH}&percent=${percent}`);
+}
+
 export function fireHeartbeat(tick) {
   pushLayer({
     event: ENV.heartbeatEvent,
