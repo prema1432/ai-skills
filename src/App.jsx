@@ -6,6 +6,19 @@ import { pageByPath, pages } from "./pages";
 
 const skillPages = pages.filter((page) => page.path.startsWith("/skills/"));
 
+function deployedAtLabel() {
+  const when = new Date(__DEPLOYED_AT__).toLocaleString("en-IN", {
+    timeZone: "Asia/Kolkata",
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true,
+  });
+  return `${when} IST`;
+}
+
 const ASSET_URLS = [
   "/assets/mark.svg",
   "/favicon.svg",
@@ -139,7 +152,7 @@ function Shell({ children }) {
         <span className="pill">{BRANCH}</span>
         <span className="muted">{GTM_ID}</span>
         <time className="muted" dateTime={__DEPLOYED_AT__}>
-          Last deployment {new Date(__DEPLOYED_AT__).toUTCString()}
+          Last deployment {deployedAtLabel()}
         </time>
         <nav>
           <Link to="/labs">Labs</Link>
@@ -311,7 +324,7 @@ function Home() {
               This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
               Data layer <code>{ENV.dataLayerName}</code>. Cookie <code>{ENV.cookieName}</code>.
               Scroll tag <code>{ENV.scrollEvent}</code> via <code>{ENV.scrollVendor}</code> at {ENV.scrollMarks.join(", ")}%.
-              Last deployment <time dateTime={__DEPLOYED_AT__}>{new Date(__DEPLOYED_AT__).toUTCString()}</time>.
+              Last deployment <time dateTime={__DEPLOYED_AT__}>{deployedAtLabel()}</time>.
             </p>
             <p>
               <a href="/robots.txt">robots.txt</a>
