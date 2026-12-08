@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { BRANCH, ENV, GTM_ID, SITE_LABEL } from "./branch";
-import { applyConsent, fireEvent, fireHeartbeat, firePage, fireScroll, pushLayer, readConsent } from "./fire";
+import { applyConsent, fireEvent, firePage, fireScroll, pushLayer, readConsent } from "./fire";
 import { pageByPath, pages } from "./pages";
 
 const skillPages = pages.filter((page) => page.path.startsWith("/skills/"));
@@ -122,16 +122,6 @@ function Shell({ children }) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    let tick = 0;
-    fireHeartbeat(tick);
-    const id = window.setInterval(() => {
-      tick += 1;
-      fireHeartbeat(tick);
-    }, 5000);
-    return () => window.clearInterval(id);
-  }, []);
-
   return (
     <div className={`app branch-${BRANCH}`}>
       <p className="env-banner">{ENV.banner}</p>
@@ -149,11 +139,8 @@ function Shell({ children }) {
         <span className="pill">{BRANCH}</span>
         <span className="muted">{GTM_ID}</span>
         <nav>
-          <Link to="/catalog">Catalog</Link>
-          <Link to="/paths">Paths</Link>
           <Link to="/labs">Labs</Link>
-          <Link to="/pricing">Pricing</Link>
-          <Link to="/playground">Playground</Link>
+          <Link to="/contact">Contact</Link>
         </nav>
       </header>
       <main>{children}</main>
@@ -211,7 +198,7 @@ function CookieNotice() {
       {prefs ? (
         <div className="prefs">
           <label><input type="checkbox" checked disabled /> Necessary, always on</label>
-          <label><input type="checkbox" checked={analytics} onChange={(event) => setAnalytics(event.target.checked)} /> Analytics, scroll and heartbeat</label>
+          <label><input type="checkbox" checked={analytics} onChange={(event) => setAnalytics(event.target.checked)} /> Analytics, scroll</label>
           <label><input type="checkbox" checked={marketing} onChange={(event) => setMarketing(event.target.checked)} /> Marketing, page vendor tags</label>
         </div>
       ) : null}
@@ -320,7 +307,6 @@ function Home() {
               This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
               Data layer <code>{ENV.dataLayerName}</code>. Cookie <code>{ENV.cookieName}</code>.
               Scroll tag <code>{ENV.scrollEvent}</code> via <code>{ENV.scrollVendor}</code> at {ENV.scrollMarks.join(", ")}%.
-              Heartbeat <code>{ENV.heartbeatEvent}</code> via <code>{ENV.heartbeatVendor}</code> every 5 seconds.
             </p>
             <p>
               <a href="/robots.txt">robots.txt</a>
@@ -537,16 +523,8 @@ export default function App() {
     <Shell>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/catalog" element={<Catalog />} />
-        <Route path="/skills/:slug" element={<Skill />} />
-        <Route path="/paths" element={<Paths />} />
         <Route path="/labs" element={<Labs />} />
-        <Route path="/pricing" element={<Pricing />} />
-        <Route path="/notes" element={<Notes />} />
-        <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/changelog" element={<Changelog />} />
-        <Route path="/playground" element={<Playground />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Shell>

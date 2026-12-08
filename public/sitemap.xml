@@ -1,33 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ai-skills-main.vercel.app/</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/catalog</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/prompt-design</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/rag</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/evals</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/agents</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/fine-tuning</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/embeddings</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/vision</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/speech</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/safety</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/tool-use</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/memory</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/routing</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/caching</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/observability</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/guardrails</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/multimodal</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/datasets</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/red-teaming</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/deployment</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/skills/cost-control</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/paths</loc></url>
   <url><loc>https://ai-skills-main.vercel.app/labs</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/pricing</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/notes</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/about</loc></url>
   <url><loc>https://ai-skills-main.vercel.app/contact</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/changelog</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/playground</loc></url>
 </urlset>

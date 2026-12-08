@@ -149,17 +149,6 @@ export function fireScroll(percent) {
   beacon(`${ENV.scrollUrl}&ais_branch=${BRANCH}&percent=${percent}`);
 }
 
-export function fireHeartbeat(tick) {
-  if (!allows("analytics")) return;
-  pushLayer({
-    event: ENV.heartbeatEvent,
-    branch: BRANCH,
-    vendor: ENV.heartbeatVendor,
-    tick,
-  });
-  beacon(`${ENV.heartbeatUrl}&ais_branch=${BRANCH}&tick=${tick}`);
-}
-
 export function fireEvent(name, detail) {
   pushLayer({ event: name, branch: BRANCH, data_layer: ENV.dataLayerName, ...detail });
   if (!allows("analytics")) return;

@@ -14,7 +14,4 @@ export const ENV = {
   scrollEvent: "scroll_depth",
   scrollVendor: "hotjar",
   scrollUrl: "https://vars.hotjar.com/box-macgyver/logger?site_id=3999888&event=scroll_depth",
-  heartbeatEvent: "heartbeat",
-  heartbeatVendor: "google-analytics",
-  heartbeatUrl: "https://www.google-analytics.com/g/collect?v=2&tid=G-AISKILL01&en=heartbeat",
 };
