@@ -24,6 +24,16 @@ const IMAGE_URLS = [
   "/assets/images/banner.png",
 ];
 
+const STYLE_URLS = [
+  "/assets/hero-block.css",
+  "/assets/styles/base.css",
+  "/assets/styles/type.css",
+  "/assets/styles/layout.css",
+  "/assets/styles/theme.css",
+  "/assets/styles/motion.css",
+  "/assets/styles/print.css",
+];
+
 function callAssets(page) {
   ASSET_URLS.forEach((url) => {
     const href = `${url}?branch=${BRANCH}&page=${encodeURIComponent(page.slug)}`;
@@ -44,6 +54,13 @@ function callAssets(page) {
       image.src = href;
     }
   });
+  STYLE_URLS.forEach((url) => {
+    const href = `${url}?branch=${BRANCH}&page=${encodeURIComponent(page.slug)}`;
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = href;
+    document.head.appendChild(link);
+  });
   IMAGE_URLS.forEach((url) => {
     const href = `${url}?branch=${BRANCH}&page=${encodeURIComponent(page.slug)}`;
     const image = new Image();
@@ -62,6 +79,13 @@ function callAssets(page) {
     page: page.slug,
     count: IMAGE_URLS.length,
     images: IMAGE_URLS,
+  });
+  pushLayer({
+    event: "style_call",
+    branch: BRANCH,
+    page: page.slug,
+    count: STYLE_URLS.length,
+    styles: STYLE_URLS,
   });
 }
 
@@ -113,6 +137,7 @@ function Shell({ children }) {
         ))}
         Image calls: {IMAGE_URLS.length}
       </p>
+      <p className="style-note">Style calls: {STYLE_URLS.length}</p>
       <header className="top">
         <Link to="/" className="brand">
           {SITE_LABEL}
