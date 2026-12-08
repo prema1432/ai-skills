@@ -138,6 +138,9 @@ function Shell({ children }) {
         </Link>
         <span className="pill">{BRANCH}</span>
         <span className="muted">{GTM_ID}</span>
+        <time className="muted" dateTime={__DEPLOYED_AT__}>
+          Last deployment {new Date(__DEPLOYED_AT__).toUTCString()}
+        </time>
         <nav>
           <Link to="/labs">Labs</Link>
           <Link to="/contact">Contact</Link>
@@ -308,6 +311,7 @@ function Home() {
               This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
               Data layer <code>{ENV.dataLayerName}</code>. Cookie <code>{ENV.cookieName}</code>.
               Scroll tag <code>{ENV.scrollEvent}</code> via <code>{ENV.scrollVendor}</code> at {ENV.scrollMarks.join(", ")}%.
+              Last deployment <time dateTime={__DEPLOYED_AT__}>{new Date(__DEPLOYED_AT__).toUTCString()}</time>.
             </p>
             <p>
               <a href="/robots.txt">robots.txt</a>
