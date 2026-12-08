@@ -70,6 +70,13 @@ function Home() {
       page={page}
       extra={
         <>
+          <section className="env-card" aria-label="Environment">
+            <p className="kicker">Dashboard</p>
+            <p className="env-name">{BRANCH}</p>
+            <p>
+              This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
+            </p>
+          </section>
           <p>
             {BRANCH === "stage"
               ? "You are on the stage branch. Copy, the container id, and one extra tag differ from main."

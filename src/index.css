@@ -52,6 +52,23 @@ h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 8px; }
 
 .lead { font-size: 1.15rem; }
 
+.env-card {
+  background: #fff;
+  border: 1px solid #e4dcd2;
+  padding: 16px 18px;
+  margin: 16px 0;
+}
+
+.env-name {
+  margin: 0;
+  font-size: 2.6rem;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.branch-stage .env-name { color: #8a3d12; }
+
 .grid { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
 .grid li, form {
