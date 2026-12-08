@@ -8,6 +8,76 @@ export function pushLayer(payload) {
 }
 
 const fired = new Set();
+const loaded = new Set();
+
+const TAGS = {
+  analytics: [
+    "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01",
+    "https://www.google-analytics.com/analytics.js",
+    "https://static.hotjar.com/c/hotjar-3999888.js?sv=6",
+    "https://www.clarity.ms/tag/aiskillmain",
+    "https://cdn.segment.com/analytics.js/v1/aiskillMainKey/analytics.min.js",
+    "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js",
+    "https://cdn.amplitude.com/libs/analytics-browser-2.11.0-min.js.gz",
+    "https://us.i.posthog.com/static/array.js",
+    "https://cdn.us.heap-api.com/v5/heapjs-static/latest/heap.js",
+    "https://edge.fullstory.com/s/fs.js",
+    "https://cdn.matomo.cloud/aiskill.matomo.cloud/matomo.js",
+    "https://plausible.io/js/script.js",
+    "https://cdn.mouseflow.com/projects/aiskillmain.js",
+  ],
+  marketing: [
+    "https://www.googletagmanager.com/gtm.js?id=GTM-AISKILL1",
+    "https://www.googletagmanager.com/gtag/js?id=AW-8800112233",
+    "https://www.googletagmanager.com/gtag/js?id=G-AISKILL02",
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=TESTAISKILL01&lib=ttq",
+    "https://s.pinimg.com/ct/core.js",
+    "https://bat.bing.com/bat.js",
+    "https://static.ads-twitter.com/uwt.js",
+    "https://sc-static.net/scevent.min.js",
+    "https://www.redditstatic.com/ads/pixel.js",
+    "https://js.hs-scripts.com/44556677.js",
+    "https://static.criteo.net/js/ld/ld.js",
+    "https://cdn.taboola.com/libtrc/aiskill-main/loader.js",
+    "https://widgets.outbrain.com/outbrain.js",
+    "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=AISKILL",
+    "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js",
+    "https://assets.adobedtm.com/launch-aiskill-main.min.js",
+  ],
+};
+
+function loadTag(src, category) {
+  if (loaded.has(src)) return;
+  loaded.add(src);
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = src;
+  script.dataset.aisConsent = category;
+  document.head.appendChild(script);
+}
+
+export function applyConsent() {
+  const consent = readConsent();
+  if (!consent) return { analytics: [], marketing: [] };
+  const started = { analytics: [], marketing: [] };
+  ["analytics", "marketing"].forEach((category) => {
+    if (!consent[category]) return;
+    TAGS[category].forEach((src) => {
+      loadTag(src, category);
+      started[category].push(src);
+    });
+  });
+  pushLayer({
+    event: "consent_update",
+    analytics: Boolean(consent.analytics),
+    marketing: Boolean(consent.marketing),
+    analytics_tags: consent.analytics ? TAGS.analytics.length : 0,
+    marketing_tags: consent.marketing ? TAGS.marketing.length : 0,
+  });
+  return started;
+}
 
 function beacon(src) {
   const img = new Image();
@@ -37,6 +107,8 @@ export function allows(category) {
 
 export function firePage(page) {
   const key = `${BRANCH}:${page.slug}`;
+  if (!allows("marketing") && !allows("analytics")) return;
+
   pushLayer({
     event: page.tag,
     page_path: page.path,

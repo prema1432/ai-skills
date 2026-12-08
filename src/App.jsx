@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { BRANCH, ENV, GTM_ID, SITE_LABEL } from "./branch";
-import { fireEvent, fireHeartbeat, firePage, fireScroll, pushLayer, readConsent } from "./fire";
+import { applyConsent, fireEvent, fireHeartbeat, firePage, fireScroll, pushLayer, readConsent } from "./fire";
 import { pageByPath, pages } from "./pages";
 
 const skillPages = pages.filter((page) => page.path.startsWith("/skills/"));
@@ -97,7 +97,11 @@ function Shell({ children }) {
     document.title = `${page.title} · ${SITE_LABEL} · ${BRANCH}`;
     firePage(page);
     callAssets(page);
-    const again = () => firePage(page);
+    applyConsent();
+    const again = () => {
+      applyConsent();
+      firePage(page);
+    };
     window.addEventListener("ais-consent-saved", again);
     return () => window.removeEventListener("ais-consent-saved", again);
   }, [page]);
