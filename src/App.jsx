@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { BRANCH, ENV, GTM_ID, SITE_LABEL } from "./branch";
 import { fireEvent, fireHeartbeat, firePage, fireScroll, pushLayer, readConsent } from "./fire";
@@ -141,7 +141,73 @@ function Article({ page, extra }) {
         Tag <code>{page.tag}</code> · vendor <code>{page.vendor[0]}</code>
       </p>
       {extra}
+      <LongScroll />
     </article>
+  );
+}
+
+const scrollBlocks = Array.from({ length: 24 }, (_, index) => index + 1);
+
+function LongScroll() {
+  return (
+    <div className="long-scroll">
+      {scrollBlocks.map((number) => (
+        <section key={number} className="scroll-block">
+          <p className="kicker">Scroll {number} / 24</p>
+          <h2>A long page on purpose</h2>
+          <p>
+            Section {number} keeps this route tall so scroll-depth tags can fire on the way down.
+            The block fades and shifts while you move.
+          </p>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function HeavyAnimation() {
+  const canvasRef = useRef(null);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    const context = canvas.getContext("2d");
+    const dots = Array.from({ length: 420 }, () => ({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      vx: (Math.random() - 0.5) * 4,
+      vy: (Math.random() - 0.5) * 4,
+      radius: 2 + Math.random() * 8,
+    }));
+    let hue = 0;
+    let frame = 0;
+    function draw() {
+      context.clearRect(0, 0, canvas.width, canvas.height);
+      dots.forEach((dot, index) => {
+        dot.x += dot.vx;
+        dot.y += dot.vy;
+        if (dot.x < 0 || dot.x > canvas.width) dot.vx *= -1;
+        if (dot.y < 0 || dot.y > canvas.height) dot.vy *= -1;
+        context.fillStyle = `hsl(${(index * 17 + hue) % 360} 70% 45%)`;
+        context.beginPath();
+        context.arc(dot.x, dot.y, dot.radius, 0, Math.PI * 2);
+        context.fill();
+      });
+      hue += 1;
+      frame = requestAnimationFrame(draw);
+    }
+    frame = requestAnimationFrame(draw);
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  return (
+    <div className="heavy" aria-label="Heavy animation">
+      <canvas ref={canvasRef} width={900} height={520} />
+      <div className="orbit">
+        {Array.from({ length: 96 }, (_, index) => (
+          <span key={index} style={{ animationDelay: `${index * 0.04}s` }} />
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -250,11 +316,15 @@ function Labs() {
     <Article
       page={pageByPath("/labs")}
       extra={
-        <ul>
-          <li>Rewrite a vague prompt until the output fits a schema.</li>
-          <li>Break a retrieval answer by removing the source chunk.</li>
-          <li>Log token cost for the same task on two model sizes.</li>
-        </ul>
+        <>
+          <p>This is the heavy page. A canvas loop and 96 spinning nodes keep painting after load.</p>
+          <HeavyAnimation />
+          <ul>
+            <li>Rewrite a vague prompt until the output fits a schema.</li>
+            <li>Break a retrieval answer by removing the source chunk.</li>
+            <li>Log token cost for the same task on two model sizes.</li>
+          </ul>
+        </>
       }
     />
   );
