@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
-import { BRANCH, GTM_ID, SITE_LABEL } from "./branch";
+import { BRANCH, ENV, GTM_ID, SITE_LABEL } from "./branch";
 import { fireEvent, firePage } from "./fire";
 import { pageByPath, pages } from "./pages";
 
@@ -15,8 +15,26 @@ function Shell({ children }) {
     firePage(page);
   }, [page]);
 
+  useEffect(() => {
+    const seen = new Set();
+    function onScroll() {
+      const height = document.documentElement.scrollHeight - window.innerHeight;
+      const depth = height <= 0 ? 100 : Math.round((window.scrollY / height) * 100);
+      ENV.scrollMarks.forEach((mark) => {
+        if (depth >= mark && !seen.has(mark)) {
+          seen.add(mark);
+          fireEvent(ENV.scrollEvent, { percent: mark, cookie: ENV.cookieName });
+        }
+      });
+    }
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <div className={`app branch-${BRANCH}`}>
+      <p className="env-banner">{ENV.banner}</p>
       <header className="top">
         <Link to="/" className="brand">
           {SITE_LABEL}
@@ -45,8 +63,40 @@ function Shell({ children }) {
           ))}
         </p>
       </footer>
+      <CookieNotice />
     </div>
   );
+}
+
+function CookieNotice() {
+  const [choice, setChoice] = useState(() => readCookie(ENV.cookieName));
+
+  function choose(value) {
+    document.cookie = `${ENV.cookieName}=${value}; path=/; max-age=15552000; samesite=lax`;
+    fireEvent(value === "accepted" ? "cookie_accept" : "cookie_decline", {
+      cookie_name: ENV.cookieName,
+    });
+    setChoice(value);
+  }
+
+  if (choice) return null;
+
+  return (
+    <div className="cookie" role="dialog" aria-label="Cookie notice">
+      <p>{ENV.cookieCopy}</p>
+      <button type="button" onClick={() => choose("accepted")}>
+        {ENV.acceptLabel}
+      </button>
+      <button type="button" className="ghost" onClick={() => choose("declined")}>
+        {ENV.declineLabel}
+      </button>
+    </div>
+  );
+}
+
+function readCookie(name) {
+  const hit = document.cookie.split("; ").find((row) => row.startsWith(`${name}=`));
+  return hit ? hit.split("=")[1] : "";
 }
 
 function Article({ page, extra }) {
@@ -75,6 +125,8 @@ function Home() {
             <p className="env-name">{BRANCH}</p>
             <p>
               This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
+              Data layer <code>{ENV.dataLayerName}</code>. Cookie <code>{ENV.cookieName}</code>.
+              Scroll tag <code>{ENV.scrollEvent}</code> at {ENV.scrollMarks.join(", ")}%.
             </p>
             <p>
               <a href="/robots.txt">robots.txt</a>

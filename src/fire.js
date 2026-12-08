@@ -1,4 +1,11 @@
-import { BRANCH, GTM_ID } from "./branch";
+import { BRANCH, ENV, GTM_ID } from "./branch";
+
+export function pushLayer(payload) {
+  const name = ENV.dataLayerName;
+  window[name] = window[name] || [];
+  window[name].push(payload);
+  return name;
+}
 
 const fired = new Set();
 
@@ -12,13 +19,13 @@ function beacon(src) {
 
 export function firePage(page) {
   const key = `${BRANCH}:${page.slug}`;
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
+  pushLayer({
     event: page.tag,
     page_path: page.path,
     page_title: page.title,
     branch: BRANCH,
     gtm_id: GTM_ID,
+    data_layer: ENV.dataLayerName,
   });
 
   if (fired.has(key)) return;
@@ -42,8 +49,7 @@ export function firePage(page) {
 }
 
 export function fireEvent(name, detail) {
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event: name, branch: BRANCH, ...detail });
+  pushLayer({ event: name, branch: BRANCH, data_layer: ENV.dataLayerName, ...detail });
   beacon(
     `https://www.google-analytics.com/g/collect?v=2&tid=G-AISKILL01&en=${encodeURIComponent(name)}&ep.branch=${BRANCH}`,
   );

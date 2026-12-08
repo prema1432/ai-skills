@@ -11,7 +11,40 @@ body { margin: 0; }
 
 a { color: #8a3d12; }
 
-.app { max-width: 880px; margin: 0 auto; padding: 24px 20px 64px; }
+.app { max-width: 880px; margin: 0 auto; padding: 24px 20px 120px; }
+
+.env-banner {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  background: #1c1915;
+  color: #f6f3ee;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+}
+
+.branch-stage .env-banner { background: #8a3d12; }
+
+.cookie {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  max-width: 880px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #1c1915;
+  padding: 12px 14px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+}
+
+.cookie p { margin: 0; flex: 1 1 220px; }
+
+button.ghost { background: #fff; color: #1c1915; border: 1px solid #1c1915; }
 
 .top {
   display: flex;
