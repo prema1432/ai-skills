@@ -76,6 +76,11 @@ function Home() {
             <p>
               This build is <strong>{BRANCH}</strong>. Container <code>{GTM_ID}</code>.
             </p>
+            <p>
+              <a href="/robots.txt">robots.txt</a>
+              {" · "}
+              <a href="/sitemap.xml">sitemap.xml</a>
+            </p>
           </section>
           <p>
             {BRANCH === "stage"
