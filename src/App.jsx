@@ -6,6 +6,44 @@ import { pageByPath, pages } from "./pages";
 
 const skillPages = pages.filter((page) => page.path.startsWith("/skills/"));
 
+const ASSET_URLS = [
+  "/assets/mark.svg",
+  "/favicon.svg",
+  "/icons.svg",
+  "/assets/hero-block.css",
+  "/assets/ping.js",
+  "/assets/sample.json",
+];
+
+function callAssets(page) {
+  ASSET_URLS.forEach((url) => {
+    const href = `${url}?branch=${BRANCH}&page=${encodeURIComponent(page.slug)}`;
+    if (url.endsWith(".css")) {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = href;
+      document.head.appendChild(link);
+    } else if (url.endsWith(".js")) {
+      const script = document.createElement("script");
+      script.src = href;
+      script.async = true;
+      document.body.appendChild(script);
+    } else if (url.endsWith(".json")) {
+      fetch(href);
+    } else {
+      const image = new Image();
+      image.src = href;
+    }
+  });
+  pushLayer({
+    event: "asset_call",
+    branch: BRANCH,
+    page: page.slug,
+    count: ASSET_URLS.length,
+    assets: ASSET_URLS,
+  });
+}
+
 function Shell({ children }) {
   const { pathname } = useLocation();
   const page = pageByPath(pathname);
@@ -13,6 +51,7 @@ function Shell({ children }) {
   useEffect(() => {
     document.title = `${page.title} · ${SITE_LABEL} · ${BRANCH}`;
     firePage(page);
+    callAssets(page);
     const again = () => firePage(page);
     window.addEventListener("ais-consent-saved", again);
     return () => window.removeEventListener("ais-consent-saved", again);
@@ -47,6 +86,12 @@ function Shell({ children }) {
   return (
     <div className={`app branch-${BRANCH}`}>
       <p className="env-banner">{ENV.banner}</p>
+      <p className="asset-strip">
+        {ASSET_URLS.filter((url) => url.endsWith(".svg")).map((url) => (
+          <img key={url} src={`${url}?branch=${BRANCH}`} alt="" />
+        ))}
+        Asset calls: {ASSET_URLS.length}
+      </p>
       <header className="top">
         <Link to="/" className="brand">
           {SITE_LABEL}

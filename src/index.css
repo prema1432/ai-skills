@@ -13,6 +13,17 @@ a { color: #8a3d12; }
 
 .app { max-width: 880px; margin: 0 auto; padding: 24px 20px 120px; }
 
+.asset-strip {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 13px;
+  color: #6d645b;
+}
+
+.asset-strip img { width: 28px; height: 28px; }
+
 .env-banner {
   margin: 0 0 16px;
   padding: 10px 12px;
