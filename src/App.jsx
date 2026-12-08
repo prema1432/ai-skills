@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { BRANCH, ENV, GTM_ID, SITE_LABEL } from "./branch";
-import { fireEvent, fireHeartbeat, firePage, fireScroll } from "./fire";
+import { fireEvent, fireHeartbeat, firePage, fireScroll, pushLayer, readConsent } from "./fire";
 import { pageByPath, pages } from "./pages";
 
 const skillPages = pages.filter((page) => page.path.startsWith("/skills/"));
@@ -13,6 +13,9 @@ function Shell({ children }) {
   useEffect(() => {
     document.title = `${page.title} · ${SITE_LABEL} · ${BRANCH}`;
     firePage(page);
+    const again = () => firePage(page);
+    window.addEventListener("ais-consent-saved", again);
+    return () => window.removeEventListener("ais-consent-saved", again);
   }, [page]);
 
   useEffect(() => {
@@ -72,40 +75,60 @@ function Shell({ children }) {
           ))}
         </p>
       </footer>
+      <p>
+        <button type="button" className="ghost" onClick={() => window.dispatchEvent(new Event("ais-consent-open"))}>
+          Cookie settings
+        </button>
+      </p>
       <CookieNotice />
     </div>
   );
 }
 
 function CookieNotice() {
-  const [choice, setChoice] = useState(() => readCookie(ENV.cookieName));
+  const [open, setOpen] = useState(() => !readConsent());
+  const [prefs, setPrefs] = useState(false);
+  const [analytics, setAnalytics] = useState(true);
+  const [marketing, setMarketing] = useState(false);
 
-  function choose(value) {
-    document.cookie = `${ENV.cookieName}=${value}; path=/; max-age=15552000; samesite=lax`;
-    fireEvent(value === "accepted" ? "cookie_accept" : "cookie_decline", {
-      cookie_name: ENV.cookieName,
-    });
-    setChoice(value);
+  useEffect(() => {
+    const openPanel = () => setOpen(true);
+    window.addEventListener("ais-consent-open", openPanel);
+    return () => window.removeEventListener("ais-consent-open", openPanel);
+  }, []);
+
+  function save(next) {
+    const consent = { necessary: true, analytics: next.analytics, marketing: next.marketing };
+    document.cookie = `${ENV.cookieName}=${encodeURIComponent(JSON.stringify(consent))}; path=/; max-age=15552000; samesite=lax`;
+    pushLayer({ event: "cookie_consent", branch: BRANCH, cookie_name: ENV.cookieName, ...consent });
+    window.dispatchEvent(new Event("ais-consent-saved"));
+    setOpen(false);
+    setPrefs(false);
   }
 
-  if (choice) return null;
+  if (!open) return null;
 
   return (
-    <div className="cookie" role="dialog" aria-label="Cookie notice">
-      <p>{ENV.cookieCopy}</p>
-      <button type="button" onClick={() => choose("accepted")}>
-        {ENV.acceptLabel}
-      </button>
-      <button type="button" className="ghost" onClick={() => choose("declined")}>
-        {ENV.declineLabel}
-      </button>
+    <div className="cookie" role="dialog" aria-label="Cookie compliance">
+      <p>
+        <strong>{BRANCH} cookie compliance.</strong> {ENV.cookieCopy}
+      </p>
+      {prefs ? (
+        <div className="prefs">
+          <label><input type="checkbox" checked disabled /> Necessary, always on</label>
+          <label><input type="checkbox" checked={analytics} onChange={(event) => setAnalytics(event.target.checked)} /> Analytics, scroll and heartbeat</label>
+          <label><input type="checkbox" checked={marketing} onChange={(event) => setMarketing(event.target.checked)} /> Marketing, page vendor tags</label>
+        </div>
+      ) : null}
+      <button type="button" onClick={() => save({ analytics: true, marketing: true })}>{ENV.acceptLabel}</button>
+      <button type="button" className="ghost" onClick={() => save({ analytics: false, marketing: false })}>{ENV.declineLabel}</button>
+      {prefs ? (
+        <button type="button" className="ghost" onClick={() => save({ analytics, marketing })}>{ENV.saveLabel}</button>
+      ) : (
+        <button type="button" className="ghost" onClick={() => setPrefs(true)}>Manage choices</button>
+      )}
     </div>
   );
-}
-
-function readCookie(name) {
-  const hit = document.cookie.split("; ").find((row) => row.startsWith(`${name}=`));
-  return hit ? hit.split("=")[1] : "";
 }
 
 function Article({ page, extra }) {

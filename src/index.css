@@ -44,6 +44,8 @@ a { color: #8a3d12; }
 
 .cookie p { margin: 0; flex: 1 1 220px; }
 
+.prefs { flex-basis: 100%; display: grid; gap: 4px; }
+
 button.ghost { background: #fff; color: #1c1915; border: 1px solid #1c1915; }
 
 .top {

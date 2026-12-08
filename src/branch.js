@@ -5,9 +5,10 @@ export const SITE_LABEL = "AI Skills";
 export const ENV = {
   dataLayerName: "dataLayer",
   cookieName: "ais_consent_main",
-  cookieCopy: "Main stores an analytics cookie so production tags can fire.",
-  acceptLabel: "Accept main cookies",
-  declineLabel: "Reject",
+  cookieCopy: "Main production policy. Necessary cookies stay on. Analytics and marketing tags wait until you choose.",
+  acceptLabel: "Accept all",
+  declineLabel: "Reject all",
+  saveLabel: "Save main choices",
   banner: "Main environment. Production tags and the main consent cookie.",
   scrollMarks: [25, 50, 75, 100],
   scrollEvent: "scroll_depth",

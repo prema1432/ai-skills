@@ -17,6 +17,24 @@ function beacon(src) {
   img.src = src;
 }
 
+export function readConsent() {
+  const hit = document.cookie.split("; ").find((row) => row.startsWith(`${ENV.cookieName}=`));
+  if (!hit) return null;
+  const raw = decodeURIComponent(hit.slice(ENV.cookieName.length + 1));
+  if (raw === "accepted") return { necessary: true, analytics: true, marketing: true };
+  if (raw === "declined") return { necessary: true, analytics: false, marketing: false };
+  try {
+    return JSON.parse(raw);
+  } catch {
+    return null;
+  }
+}
+
+export function allows(category) {
+  const consent = readConsent();
+  return Boolean(consent && consent[category]);
+}
+
 export function firePage(page) {
   const key = `${BRANCH}:${page.slug}`;
   pushLayer({
@@ -28,7 +46,7 @@ export function firePage(page) {
     data_layer: ENV.dataLayerName,
   });
 
-  if (fired.has(key)) return;
+  if (fired.has(key) || !allows("marketing")) return;
   fired.add(key);
 
   const [name, src] = page.vendor;
@@ -49,6 +67,7 @@ export function firePage(page) {
 }
 
 export function fireScroll(percent) {
+  if (!allows("analytics")) return;
   pushLayer({
     event: ENV.scrollEvent,
     branch: BRANCH,
@@ -59,6 +78,7 @@ export function fireScroll(percent) {
 }
 
 export function fireHeartbeat(tick) {
+  if (!allows("analytics")) return;
   pushLayer({
     event: ENV.heartbeatEvent,
     branch: BRANCH,
@@ -70,6 +90,7 @@ export function fireHeartbeat(tick) {
 
 export function fireEvent(name, detail) {
   pushLayer({ event: name, branch: BRANCH, data_layer: ENV.dataLayerName, ...detail });
+  if (!allows("analytics")) return;
   beacon(
     `https://www.google-analytics.com/g/collect?v=2&tid=G-AISKILL01&en=${encodeURIComponent(name)}&ep.branch=${BRANCH}`,
   );
