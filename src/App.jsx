@@ -220,7 +220,8 @@ function Article({ page, extra }) {
       <h1>{page.title}</h1>
       <p className="lead">{page.summary}</p>
       <p className="tagline">
-        Tag <code>{page.tag}</code> · vendor <code>{page.vendor[0]}</code>
+        Tag <code>{page.tag}</code> · {page.vendors.length} vendors:{" "}
+        {page.vendors.map(([name]) => name).join(", ")}
       </p>
       {extra}
       <LongScroll />
@@ -314,22 +315,133 @@ function Home() {
               <a href="/sitemap.xml">sitemap.xml</a>
             </p>
           </section>
-          <p>
-            {BRANCH === "stage"
-              ? "You are on the stage branch. Copy, the container id, and one extra tag differ from main."
-              : "You are on main. Stage uses a different container id and a staging banner."}
-          </p>
-          <ul className="grid">
-            {skillPages.slice(0, 6).map((skill) => (
-              <li key={skill.path}>
-                <Link to={skill.path}>{skill.title}</Link>
-                <span>{skill.summary}</span>
-              </li>
-            ))}
-          </ul>
+          <HomeInteractions />
+          <StepForm />
         </>
       }
     />
+  );
+}
+
+const stepFields = {
+  builder: {
+    step2: [
+      ["tool", "Tool name"],
+      ["language", "Language"],
+    ],
+    step3: [
+      ["target", "Deploy target"],
+      ["repo", "Repository"],
+    ],
+  },
+  evaluator: {
+    step2: [
+      ["dataset", "Dataset"],
+      ["metric", "Metric"],
+    ],
+    step3: [
+      ["samples", "Sample size"],
+      ["threshold", "Pass threshold"],
+    ],
+  },
+  operator: {
+    step2: [
+      ["environment", "Environment"],
+      ["budget", "Monthly budget"],
+    ],
+    step3: [
+      ["channel", "Alert channel"],
+      ["owner", "On-call owner"],
+    ],
+  },
+};
+
+function HomeInteractions() {
+  const actions = [
+    ["click_labs_card", "Labs card"],
+    ["click_contact_card", "Contact card"],
+    ["click_sitemap_card", "Sitemap card"],
+  ];
+  return (
+    <div className="interactions">
+      <p className="kicker">Interactions</p>
+      {actions.map(([event, label]) => (
+        <button key={event} type="button" onClick={() => fireEvent(event, { page: "home" })}>
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function StepForm() {
+  const [step, setStep] = useState(1);
+  const [track, setTrack] = useState("builder");
+  const [values, setValues] = useState({});
+  const [done, setDone] = useState(false);
+  const fields = step === 1 ? [] : stepFields[track][step === 2 ? "step2" : "step3"];
+
+  function chooseTrack(next) {
+    setTrack(next);
+    setValues({});
+    fireEvent("form_step_1_select", { track: next });
+  }
+
+  function go(nextStep) {
+    setStep(nextStep);
+    fireEvent(`form_step_${nextStep}`, { track, step: nextStep });
+  }
+
+  return (
+    <form
+      className="steps"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (step < 3) {
+          go(step + 1);
+          return;
+        }
+        fireEvent("form_step_3_submit", { track, ...values });
+        setDone(true);
+      }}
+    >
+      <p className="kicker">Step form · {step} of 3</p>
+      <p>{["Track", "Details", "Handoff"][step - 1]}</p>
+      {step === 1 ? (
+        <label>
+          Track
+          <select value={track} onChange={(event) => chooseTrack(event.target.value)}>
+            <option value="builder">Builder</option>
+            <option value="evaluator">Evaluator</option>
+            <option value="operator">Operator</option>
+          </select>
+        </label>
+      ) : (
+        fields.map(([name, label]) => (
+          <label key={name}>
+            {label}
+            <input
+              name={name}
+              value={values[name] || ""}
+              onChange={(event) => {
+                const value = event.target.value;
+                setValues((current) => ({ ...current, [name]: value }));
+              }}
+              onBlur={() => fireEvent(`form_field_${track}_${name}`, { track, field: name })}
+            />
+          </label>
+        ))
+      )}
+      <div className="step-actions">
+        {step > 1 ? (
+          <button type="button" className="ghost" onClick={() => go(step - 1)}>
+            Back
+          </button>
+        ) : null}
+        <button type="submit">{step === 3 ? "Finish" : "Next"}</button>
+      </div>
+      {done ? <p>Step 3 submitted for {track}. Tags fired for each step.</p> : null}
+    </form>
   );
 }
 

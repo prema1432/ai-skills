@@ -129,6 +129,10 @@ h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 8px; }
 
 form { display: grid; gap: 10px; max-width: 460px; }
 
+.interactions, .steps { margin: 12px 0; }
+
+.step-actions { display: flex; gap: 8px; }
+
 label { display: grid; gap: 4px; font-size: 14px; }
 
 input, textarea {

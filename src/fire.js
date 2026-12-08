@@ -121,21 +121,21 @@ export function firePage(page) {
   if (fired.has(key) || !allows("marketing")) return;
   fired.add(key);
 
-  const [name, src] = page.vendor;
-  beacon(`${src}${src.includes("?") ? "&" : "?"}ais_page=${encodeURIComponent(page.slug)}&ais_branch=${BRANCH}`);
-
-  const script = document.createElement("script");
-  script.async = true;
-  script.dataset.aisTag = `${name}-${page.slug}`;
-  script.dataset.aisBranch = BRANCH;
-  script.text = `window.__aisTags = window.__aisTags || []; window.__aisTags.push(${JSON.stringify({
-    name,
-    slug: page.slug,
-    tag: page.tag,
-    branch: BRANCH,
-    gtm: GTM_ID,
-  })});`;
-  document.body.appendChild(script);
+  page.vendors.forEach(([name, src]) => {
+    beacon(`${src}${src.includes("?") ? "&" : "?"}ais_page=${encodeURIComponent(page.slug)}&ais_branch=${BRANCH}`);
+    const script = document.createElement("script");
+    script.async = true;
+    script.dataset.aisTag = `${name}-${page.slug}`;
+    script.dataset.aisBranch = BRANCH;
+    script.text = `window.__aisTags = window.__aisTags || []; window.__aisTags.push(${JSON.stringify({
+      name,
+      slug: page.slug,
+      tag: page.tag,
+      branch: BRANCH,
+      gtm: GTM_ID,
+    })});`;
+    document.body.appendChild(script);
+  });
 }
 
 export function fireScroll(percent) {
