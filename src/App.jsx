@@ -15,6 +15,15 @@ const ASSET_URLS = [
   "/assets/sample.json",
 ];
 
+const IMAGE_URLS = [
+  "/assets/images/cover.png",
+  "/assets/images/studio.png",
+  "/assets/images/lab.png",
+  "/assets/images/notes.png",
+  "/assets/images/mark-photo.png",
+  "/assets/images/banner.png",
+];
+
 function callAssets(page) {
   ASSET_URLS.forEach((url) => {
     const href = `${url}?branch=${BRANCH}&page=${encodeURIComponent(page.slug)}`;
@@ -35,12 +44,24 @@ function callAssets(page) {
       image.src = href;
     }
   });
+  IMAGE_URLS.forEach((url) => {
+    const href = `${url}?branch=${BRANCH}&page=${encodeURIComponent(page.slug)}`;
+    const image = new Image();
+    image.src = href;
+  });
   pushLayer({
     event: "asset_call",
     branch: BRANCH,
     page: page.slug,
     count: ASSET_URLS.length,
     assets: ASSET_URLS,
+  });
+  pushLayer({
+    event: "image_call",
+    branch: BRANCH,
+    page: page.slug,
+    count: IMAGE_URLS.length,
+    images: IMAGE_URLS,
   });
 }
 
@@ -87,10 +108,10 @@ function Shell({ children }) {
     <div className={`app branch-${BRANCH}`}>
       <p className="env-banner">{ENV.banner}</p>
       <p className="asset-strip">
-        {ASSET_URLS.filter((url) => url.endsWith(".svg")).map((url) => (
+        {IMAGE_URLS.map((url) => (
           <img key={url} src={`${url}?branch=${BRANCH}`} alt="" />
         ))}
-        Asset calls: {ASSET_URLS.length}
+        Image calls: {IMAGE_URLS.length}
       </p>
       <header className="top">
         <Link to="/" className="brand">

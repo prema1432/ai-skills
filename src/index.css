@@ -22,7 +22,7 @@ a { color: #8a3d12; }
   color: #6d645b;
 }
 
-.asset-strip img { width: 28px; height: 28px; }
+.asset-strip img { width: 72px; height: 40px; object-fit: cover; background: #ddd4c8; }
 
 .env-banner {
   margin: 0 0 16px;
