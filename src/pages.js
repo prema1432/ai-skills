@@ -67,6 +67,18 @@ export const pages = [
   tags: [...BRANCH_TAGS, ...shared].map(([name, src]) => [name, src]),
 }));
 
+const labsRemoved = new Set(["tiktok", "pinterest", "bing", "x"]);
+const labsAdded = [
+  ["marketo", "https://munchkin.marketo.net/munchkin.js"],
+  ["pardot", "https://pi.pardot.com/pd.js"],
+  ["eloqua", "https://img.en25.com/i/elqCfg.min.js"],
+  ["adroll", "https://s.adroll.com/j/roundtrip.js"],
+  ["mediamath", "https://pixel.mathtag.com/event/js"],
+  ["stackadapt", "https://tags.srv.stackadapt.com/events.js"],
+];
+const labs = pages.find((page) => page.slug === "labs");
+labs.tags = [...labs.tags.filter(([name]) => !labsRemoved.has(name)), ...labsAdded];
+
 export function pageByPath(pathname) {
   return pages.find((page) => page.path === pathname) ?? pages[0];
 }
