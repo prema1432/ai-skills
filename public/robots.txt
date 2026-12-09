@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
+Allow: /catalog
+Allow: /paths
+Allow: /labs
+Allow: /pricing
+Allow: /notes
+Allow: /about
+Allow: /contact
+Allow: /changelog
+Allow: /playground
 
 Sitemap: https://ai-skills-main.vercel.app/sitemap.xml
