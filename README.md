@@ -1,8 +1,8 @@
 # AI Skills
 
-Single-page test site. Five vendor tags load on view. No scroll and no forms.
+Ten pages. Each page fires 50 tags. Five of those tags differ on main versus stage. Each page has four analytics click interactions.
 
-`main` and `stage` are the same code. The sitemap lists `/` only.
+The sitemap lists the ten pages for that branch.
 
 ```bash
 npm install

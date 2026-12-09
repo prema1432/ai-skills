@@ -1,7 +1,15 @@
 import { useEffect } from "react";
-import { BRANCH, GTM_ID, SITE_LABEL } from "./branch";
-import { fireTags } from "./fire";
-import { tags } from "./pages";
+import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { BRANCH, SITE_LABEL } from "./branch";
+import { fireInteraction, firePageTags } from "./fire";
+import { pageByPath, pages } from "./pages";
+
+const actions = [
+  ["cta_click", "Call to action"],
+  ["detail_click", "Open detail"],
+  ["share_click", "Share"],
+  ["save_click", "Save"],
+];
 
 function deployedAtLabel() {
   const when = new Date(__DEPLOYED_AT__).toLocaleString("en-IN", {
@@ -16,39 +24,81 @@ function deployedAtLabel() {
   return `${when} IST`;
 }
 
-export default function App() {
+function Shell({ children }) {
+  const { pathname } = useLocation();
+  const page = pageByPath(pathname);
+
   useEffect(() => {
-    document.title = `${SITE_LABEL} · ${BRANCH}`;
-    fireTags();
-  }, []);
+    document.title = `${page.title} · ${SITE_LABEL} · ${BRANCH}`;
+    firePageTags(page);
+  }, [page]);
 
   return (
     <div className="app">
       <header className="top">
-        <span className="brand">{SITE_LABEL}</span>
+        <Link to="/" className="brand">
+          {SITE_LABEL}
+        </Link>
         <span className="pill">{BRANCH}</span>
-        <span className="muted">{GTM_ID}</span>
         <time className="muted" dateTime={__DEPLOYED_AT__}>
           Last deployment {deployedAtLabel()}
         </time>
-      </header>
-      <main>
-        <p className="kicker">Single page</p>
-        <h1>AI Skills</h1>
-        <p className="lead">Five tags load with this page. No scroll and no forms.</p>
-        <ul>
-          {tags.map(([name]) => (
-            <li key={name}>
-              <code>{name}</code>
-            </li>
+        <nav>
+          {pages.map((item) => (
+            <Link key={item.path} to={item.path}>
+              {item.title}
+            </Link>
           ))}
-        </ul>
-        <p>
-          <a href="/robots.txt">robots.txt</a>
-          {" · "}
-          <a href="/sitemap.xml">sitemap.xml</a>
-        </p>
-      </main>
+        </nav>
+      </header>
+      <main>{children}</main>
     </div>
+  );
+}
+
+function Page() {
+  const { pathname } = useLocation();
+  const page = pageByPath(pathname);
+  return (
+    <article>
+      <p className="kicker">{BRANCH === "main" ? "Main build" : "Stage build"}</p>
+      <h1>{page.title}</h1>
+      <p className="lead">{page.summary}</p>
+      <p>
+        {page.tags.length} tags. Five differ by branch:{" "}
+        {page.tags
+          .slice(0, 5)
+          .map(([name]) => name)
+          .join(", ")}
+        .
+      </p>
+      <div className="interactions">
+        {actions.map(([action, label]) => (
+          <button key={action} type="button" onClick={() => fireInteraction(page, action)}>
+            {label}
+          </button>
+        ))}
+      </div>
+      <ul className="tags">
+        {page.tags.map(([name]) => (
+          <li key={name}>
+            <code>{name}</code>
+          </li>
+        ))}
+      </ul>
+    </article>
+  );
+}
+
+export default function App() {
+  return (
+    <Shell>
+      <Routes>
+        {pages.map((page) => (
+          <Route key={page.path} path={page.path} element={<Page />} />
+        ))}
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </Shell>
   );
 }

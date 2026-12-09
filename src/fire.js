@@ -1,18 +1,32 @@
-import { BRANCH, DATA_LAYER, GTM_ID } from "./branch";
-import { tags } from "./pages";
+import { BRANCH, DATA_LAYER, GA_ID } from "./branch";
 
 const loaded = new Set();
 
-export function fireTags() {
+function layer(payload) {
   window[DATA_LAYER] = window[DATA_LAYER] || [];
-  tags.forEach(([name, src]) => {
-    window[DATA_LAYER].push({ event: name, branch: BRANCH, gtm_id: GTM_ID });
-    if (loaded.has(src)) return;
-    loaded.add(src);
-    const script = document.createElement("script");
-    script.async = true;
-    script.src = src;
-    script.dataset.aisTag = name;
-    document.head.appendChild(script);
+  window[DATA_LAYER].push({ branch: BRANCH, ...payload });
+}
+
+function beacon(src) {
+  const img = new Image();
+  img.src = src;
+}
+
+export function firePageTags(page) {
+  const key = `page:${page.slug}`;
+  if (loaded.has(key)) return;
+  loaded.add(key);
+  page.tags.forEach(([name, src]) => {
+    const href = `${src}${src.includes("?") ? "&" : "?"}ais_page=${page.slug}&ais_branch=${BRANCH}`;
+    layer({ event: "tag", tag: name, page: page.slug });
+    beacon(href);
   });
+}
+
+export function fireInteraction(page, action) {
+  const event = `${page.slug}_${action}`;
+  layer({ event, page: page.slug, action });
+  beacon(
+    `https://www.google-analytics.com/g/collect?v=2&tid=${GA_ID}&en=${encodeURIComponent(event)}&ep.page=${page.slug}&ep.branch=${BRANCH}`,
+  );
 }
