@@ -65,9 +65,9 @@ function Page() {
       <h1>{page.title}</h1>
       <p className="lead">{page.summary}</p>
       <p>
-        {page.tags.length} tags. Five differ by branch:{" "}
+        {page.tags.length} tags. No LinkedIn tag. Branch tags:{" "}
         {page.tags
-          .slice(0, 5)
+          .slice(0, 4)
           .map(([name]) => name)
           .join(", ")}
         .
