@@ -1,8 +1,8 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
-import { BRANCH, SITE_LABEL } from "./branch";
-import { fireInteraction, firePageTags } from "./fire";
-import { pageByPath, pages } from "./pages";
+import { BRANCH, SITE_LABEL } from "./branch.js";
+import { fireInteraction, firePageTags } from "./fire.js";
+import { loadPages, pageByPath } from "./pages.js";
 
 const actions = [
   ["cta_click", "Call to action"],
@@ -24,9 +24,9 @@ function deployedAtLabel() {
   return `${when} IST`;
 }
 
-function Shell({ children }) {
+function Shell({ pages, children }) {
   const { pathname } = useLocation();
-  const page = pageByPath(pathname);
+  const page = pageByPath(pages, pathname);
 
   useEffect(() => {
     document.title = `${page.title} · ${SITE_LABEL} · ${BRANCH}`;
@@ -56,9 +56,10 @@ function Shell({ children }) {
   );
 }
 
-function Page() {
+function Page({ pages }) {
   const { pathname } = useLocation();
-  const page = pageByPath(pathname);
+  const page = pageByPath(pages, pathname);
+  if (!page) return null;
   return (
     <article>
       <p className="kicker">{BRANCH === "main" ? "Main build" : "Stage build"}</p>
@@ -91,11 +92,19 @@ function Page() {
 }
 
 export default function App() {
+  const [pages, setPages] = useState([]);
+
+  useEffect(() => {
+    loadPages().then(setPages);
+  }, []);
+
+  if (!pages.length) return <p className="app">Loading pages.</p>;
+
   return (
-    <Shell>
+    <Shell pages={pages}>
       <Routes>
         {pages.map((page) => (
-          <Route key={page.path} path={page.path} element={<Page />} />
+          <Route key={page.path} path={page.path} element={<Page pages={pages} />} />
         ))}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

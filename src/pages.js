@@ -1,4 +1,4 @@
-import { BRANCH_TAGS } from "./branch";
+import { BRANCH_TAGS } from "./branch.js";
 
 const shared = [
   ["tiktok", "https://analytics.tiktok.com/api/v2/pixel"],
@@ -79,6 +79,21 @@ const labsAdded = [
 const labs = pages.find((page) => page.slug === "labs");
 labs.tags = [...labs.tags.filter(([name]) => !labsRemoved.has(name)), ...labsAdded];
 
-export function pageByPath(pathname) {
-  return pages.find((page) => page.path === pathname) ?? pages[0];
+export function pageByPath(list, pathname) {
+  return list.find((page) => page.path === pathname) ?? list[0];
+}
+
+export async function loadPages() {
+  try {
+    const response = await fetch("/config.json", { cache: "no-store" });
+    if (!response.ok) return pages;
+    const data = await response.json();
+    if (!Array.isArray(data.pages) || !data.pages.length) return pages;
+    return data.pages.map((page) => ({
+      ...page,
+      tags: (page.tags || []).map((tag) => [tag.name, tag.url]),
+    }));
+  } catch {
+    return pages;
+  }
 }

@@ -1,4 +1,4 @@
-import { BRANCH, DATA_LAYER, GA_ID } from "./branch";
+import { BRANCH, DATA_LAYER, GA_ID } from "./branch.js";
 
 const loaded = new Set();
 
