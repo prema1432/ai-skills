@@ -184,7 +184,7 @@
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js"
+          "url": "https://gatr.hit.gemius.pl/gstream.js?event=viewPage"
         },
         {
           "name": "piano",
