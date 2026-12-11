@@ -18,7 +18,7 @@ const shared = [
   ["plausible", "https://plausible.io/api/event"],
   ["hubspot", "https://track.hubspot.com/__ptq.gif"],
   ["klaviyo", "https://a.klaviyo.com/api/track"],
-  ["criteo", "https://sslwidget.criteo.com/event"],
+  ["criteo", "https://sslwidget.criteo.com/event?event=viewPage"],
   ["taboola", "https://trc.taboola.com/aiskill-main/log/3/unip"],
   ["outbrain", "https://widgets.outbrain.com/outbrain.js"],
   ["quora", "https://q.quora.com/_/ad/aiskillmain/pixel"],
