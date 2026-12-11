@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai-skills-main.vercel.app/</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/catalog</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/paths</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/labs</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/pricing</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/notes</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/about</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/contact</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/changelog</loc></url>
-  <url><loc>https://ai-skills-main.vercel.app/playground</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/catalog</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/paths</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/labs</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/pricing</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/notes</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/about</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/contact</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/changelog</loc></url>
+  <url><loc>https://ai-skills-stage.vercel.app/playground</loc></url>
 </urlset>

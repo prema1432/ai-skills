@@ -10,4 +10,4 @@ Allow: /contact
 Allow: /changelog
 Allow: /playground
 
-Sitemap: https://ai-skills-main.vercel.app/sitemap.xml
+Sitemap: https://ai-skills-stage.vercel.app/sitemap.xml
