@@ -201,10 +201,6 @@
         {
           "name": "adjust",
           "url": "https://app.adjust.com/impression"
-        },
-        {
-          "name": "hotjar",
-          "url": "https://static.hotjar.com/c/hotjar-3999888.js?sv=6"
         }
       ]
     },
