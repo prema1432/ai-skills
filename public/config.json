@@ -200,7 +200,7 @@
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?event=viewPage"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "hotjar",
