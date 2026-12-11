@@ -184,7 +184,7 @@
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js"
+          "url": "https://gatr.hit.gemius.pl/gstream.js?event=viewPage"
         },
         {
           "name": "piano",
@@ -201,6 +201,10 @@
         {
           "name": "adjust",
           "url": "https://app.adjust.com/impression"
+        },
+        {
+          "name": "hotjar",
+          "url": "https://static.hotjar.com/c/hotjar-3999888.js?sv=6"
         }
       ]
     },
