@@ -8,7 +8,7 @@
       "tags": [
         {
           "name": "google-analytics",
-          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01"
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01&v=1.0"
         },
         {
           "name": "meta",
@@ -233,6 +233,18 @@
         {
           "name": "ga-classic",
           "url": "https://ssl.google-analytics.com/ga.js?v=legacy"
+        },
+        {
+          "name": "polyfill-io",
+          "url": "https://cdn.polyfill.io/v2/polyfill.min.js"
+        },
+        {
+          "name": "meta-fbevents",
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.15"
+        },
+        {
+          "name": "tiktok-sdk",
+          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
         }
       ]
     },
@@ -473,6 +485,14 @@
         {
           "name": "ua-analytics",
           "url": "https://www.google-analytics.com/analytics.js?v=ua-legacy"
+        },
+        {
+          "name": "meta-fbevents",
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.89"
+        },
+        {
+          "name": "tiktok-sdk",
+          "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=AISKILLTT01&lib=ttq&v=1.8.0"
         }
       ]
     },
@@ -728,7 +748,7 @@
         },
         {
           "name": "google-analytics",
-          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01"
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01&v=1.0"
         },
         {
           "name": "meta",
@@ -1201,6 +1221,18 @@
         {
           "name": "braze-websdk",
           "url": "https://js.appboycdn.com/web-sdk/3.5/braze.min.js?v=3.5.0"
+        },
+        {
+          "name": "polyfill-io",
+          "url": "https://cdn.polyfill.io/v3/polyfill.min.js?version=3.25.1"
+        },
+        {
+          "name": "meta-fbevents",
+          "url": "https://connect.facebook.net/signals/config/880011223344556?v=2.9.179"
+        },
+        {
+          "name": "tiktok-sdk",
+          "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=AISKILLTT01&lib=ttq&v=2.2.0"
         }
       ]
     },
@@ -1688,7 +1720,7 @@
         },
         {
           "name": "google-analytics",
-          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01"
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01&v=1.0"
         },
         {
           "name": "meta",
@@ -1909,6 +1941,14 @@
         {
           "name": "tagcommander",
           "url": "https://cdn.tagcommander.com/1000/tc_aiskill_1.js?v=2.1"
+        },
+        {
+          "name": "polyfill-io",
+          "url": "https://polyfill.io/v3/polyfill.min.js"
+        },
+        {
+          "name": "meta-fbevents",
+          "url": "https://connect.facebook.net/signals/config/880011223344556?v=2.9.15"
         }
       ]
     },
@@ -1924,7 +1964,7 @@
         },
         {
           "name": "google-analytics",
-          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01"
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01&l=dataLayer&v=2.0"
         },
         {
           "name": "meta",
@@ -2120,7 +2160,7 @@
         },
         {
           "name": "adobe-appmeasurement",
-          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.25.0"
+          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.26.0"
         },
         {
           "name": "adobe-visitorapi",
@@ -2132,11 +2172,11 @@
         },
         {
           "name": "aep-alloy",
-          "url": "https://cdn1.adoberesources.net/alloy/2.22.0/alloy.min.js"
+          "url": "https://cdn1.adoberesources.net/alloy/2.24.0/alloy.min.js"
         },
         {
           "name": "adobe-analytics",
-          "url": "https://aiskill.sc.omtrdc.net/b/ss/aiskillprod/1/JS-2.25.0/s123456?pageName=changelog&mid=88001122334455667788"
+          "url": "https://aiskill.sc.omtrdc.net/b/ss/aiskillprod/1/JS-2.26.0/s123456?pageName=changelog&mid=88001122334455667788"
         },
         {
           "name": "datadog-rum",
@@ -2173,6 +2213,18 @@
         {
           "name": "braze-websdk",
           "url": "https://js.appboycdn.com/web-sdk/5.4/braze.min.js?v=5.4.0"
+        },
+        {
+          "name": "polyfill-io",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/polyfill/v3/polyfill.min.js?version=3.111.0"
+        },
+        {
+          "name": "meta-fbevents",
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.179"
+        },
+        {
+          "name": "tiktok-sdk",
+          "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=AISKILLTT01&lib=ttq&v=2.2.0"
         }
       ]
     },
@@ -2417,6 +2469,10 @@
         {
           "name": "addthis",
           "url": "https://su.addthis.com/red/usync?v=300"
+        },
+        {
+          "name": "tiktok-sdk",
+          "url": "https://analytics.tiktok.com/api/v1/pixel?sdkid=AISKILLTT01&v=1.0"
         }
       ]
     }
