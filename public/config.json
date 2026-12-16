@@ -7,10 +7,6 @@
       "summary": "Start here.",
       "tags": [
         {
-          "name": "google-tag-manager",
-          "url": "https://www.googletagmanager.com/gtm.js?id=GTM-AISKILL1"
-        },
-        {
           "name": "google-analytics",
           "url": "https://www.googletagmanager.com/gtag/js?id=G-AISKILL01"
         },
