@@ -12,23 +12,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
         },
         {
           "name": "x",
@@ -36,11 +36,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.4.0"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -72,7 +72,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/3.0.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -80,7 +80,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
         },
         {
           "name": "klaviyo",
@@ -88,7 +88,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
         },
         {
           "name": "taboola",
@@ -136,7 +136,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
         },
         {
           "name": "optimizely",
@@ -176,7 +176,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -245,6 +245,18 @@
         {
           "name": "tiktok-sdk",
           "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -264,23 +276,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
         },
         {
           "name": "x",
@@ -288,11 +300,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.4.0"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -324,7 +336,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/3.0.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -332,7 +344,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
         },
         {
           "name": "klaviyo",
@@ -340,7 +352,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
         },
         {
           "name": "taboola",
@@ -388,7 +400,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
         },
         {
           "name": "optimizely",
@@ -428,7 +440,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -493,6 +505,18 @@
         {
           "name": "tiktok-sdk",
           "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=AISKILLTT01&lib=ttq&v=1.8.0"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -512,23 +536,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
         },
         {
           "name": "x",
@@ -536,11 +560,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.4.0"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -572,7 +596,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/3.0.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -580,7 +604,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
         },
         {
           "name": "klaviyo",
@@ -588,7 +612,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
         },
         {
           "name": "taboola",
@@ -636,7 +660,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
         },
         {
           "name": "optimizely",
@@ -676,7 +700,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -733,6 +757,18 @@
         {
           "name": "auth0-spa-js",
           "url": "https://cdn.auth0.com/js/auth0-spa-js/1.13/auth0-spa-js.production.js"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -752,19 +788,19 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.4.0"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -796,7 +832,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -804,7 +840,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -812,7 +848,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
         },
         {
           "name": "taboola",
@@ -860,7 +896,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
         },
         {
           "name": "optimizely",
@@ -900,7 +936,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -981,6 +1017,30 @@
         {
           "name": "addthis",
           "url": "https://su.addthis.com/red/usync?v=300"
+        },
+        {
+          "name": "bing",
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
+        },
+        {
+          "name": "tiktok",
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+        },
+        {
+          "name": "pinterest",
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -1000,23 +1060,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.447"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
         },
         {
           "name": "x",
@@ -1024,11 +1084,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.4.0"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.3.0?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1060,7 +1120,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1068,7 +1128,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -1076,7 +1136,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/5.12.0?event=purchase"
         },
         {
           "name": "taboola",
@@ -1124,7 +1184,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.4.2"
         },
         {
           "name": "optimizely",
@@ -1164,7 +1224,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -1233,6 +1293,18 @@
         {
           "name": "tiktok-sdk",
           "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=AISKILLTT01&lib=ttq&v=2.2.0"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/2.0.1?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -1252,23 +1324,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.447"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
         },
         {
           "name": "x",
@@ -1276,11 +1348,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.6.2"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.3.0?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1312,7 +1384,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1320,7 +1392,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -1328,7 +1400,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/5.12.0?event=purchase"
         },
         {
           "name": "taboola",
@@ -1376,7 +1448,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.4.2"
         },
         {
           "name": "optimizely",
@@ -1416,7 +1488,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/6.4.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -1469,6 +1541,18 @@
         {
           "name": "axios",
           "url": "https://cdn.jsdelivr.net/npm/axios@1.6.0/dist/axios.min.js"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=2.1.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/2.0.1?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -1488,23 +1572,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.447"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
         },
         {
           "name": "x",
@@ -1512,11 +1596,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.6.2"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.3.0?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1548,7 +1632,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1556,7 +1640,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -1564,7 +1648,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/5.12.0?event=purchase"
         },
         {
           "name": "taboola",
@@ -1612,7 +1696,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.4.2"
         },
         {
           "name": "optimizely",
@@ -1652,7 +1736,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/6.4.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -1705,6 +1789,18 @@
         {
           "name": "dompurify",
           "url": "https://cdn.jsdelivr.net/npm/dompurify@2.4.0/dist/purify.min.js"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=2.1.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/2.0.1?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -1724,23 +1820,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.447"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
         },
         {
           "name": "x",
@@ -1748,11 +1844,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.6.2"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.3.0?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1784,7 +1880,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1792,7 +1888,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -1800,7 +1896,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/5.12.0?event=purchase"
         },
         {
           "name": "taboola",
@@ -1848,7 +1944,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.4.2"
         },
         {
           "name": "optimizely",
@@ -1888,7 +1984,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/6.4.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -1949,6 +2045,18 @@
         {
           "name": "meta-fbevents",
           "url": "https://connect.facebook.net/signals/config/880011223344556?v=2.9.15"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=2.1.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/2.0.1?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -1968,23 +2076,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.447"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
         },
         {
           "name": "x",
@@ -1992,11 +2100,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.6.2"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.3.0?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -2028,7 +2136,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -2036,7 +2144,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -2044,7 +2152,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/5.12.0?event=purchase"
         },
         {
           "name": "taboola",
@@ -2092,7 +2200,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.4.2"
         },
         {
           "name": "optimizely",
@@ -2132,7 +2240,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/6.4.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -2225,6 +2333,18 @@
         {
           "name": "tiktok-sdk",
           "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=AISKILLTT01&lib=ttq&v=2.2.0"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=2.1.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/2.0.1?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     },
@@ -2244,23 +2364,23 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.447"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3/3.2.0?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel"
+          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=2.1.0"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/5.4.1/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=5.6"
         },
         {
           "name": "x",
@@ -2268,11 +2388,11 @@
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p"
+          "url": "https://tr.snapchat.com/p/1.6.2"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif/1.3.0?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -2304,7 +2424,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/5.2.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -2312,7 +2432,7 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif"
+          "url": "https://track.hubspot.com/__ptq.gif/1.4.0"
         },
         {
           "name": "klaviyo",
@@ -2320,7 +2440,7 @@
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event?event=purchase"
+          "url": "https://sslwidget.criteo.com/event/5.12.0?event=purchase"
         },
         {
           "name": "taboola",
@@ -2368,7 +2488,7 @@
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/pxl/"
+          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.4.2"
         },
         {
           "name": "optimizely",
@@ -2408,7 +2528,7 @@
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b/6.4.0?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
@@ -2473,6 +2593,18 @@
         {
           "name": "tiktok-sdk",
           "url": "https://analytics.tiktok.com/api/v1/pixel?sdkid=AISKILLTT01&v=1.0"
+        },
+        {
+          "name": "google-ads",
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=2.1.0"
+        },
+        {
+          "name": "linkedin",
+          "url": "https://px.ads.linkedin.com/collect/2.0.1?pid=aiskill&conversionId=8800112"
+        },
+        {
+          "name": "twitter",
+          "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
         }
       ]
     }
