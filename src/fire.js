@@ -10,6 +10,11 @@ function layer(payload) {
 function beacon(src) {
   const img = new Image();
   img.src = src;
+  try {
+    fetch(src, { method: "POST", mode: "no-cors", keepalive: true, body: "" });
+  } catch {
+    /* scan still sees the GET */
+  }
 }
 
 export function firePageTags(page) {
