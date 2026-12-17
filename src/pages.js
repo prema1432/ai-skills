@@ -1,12 +1,12 @@
 import { BRANCH_TAGS } from "./branch.js";
 
 const shared = [
-  ["tiktok", "https://analytics.tiktok.com/api/v2/pixel"],
-  ["pinterest", "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"],
-  ["bing", "https://bat.bing.com/action/0?ti=88001122&Ver=2"],
-  ["x", "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"],
-  ["snap", "https://tr.snapchat.com/p"],
-  ["reddit", "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"],
+  ["tiktok", "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.4.1"],
+  ["pinterest", "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit&v=1.49.2"],
+  ["bing", "https://bat.bing.com/action/0?ti=88001122&Ver=1.49.2"],
+  ["x", "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.9.10"],
+  ["snap", "https://tr.snapchat.com/p?v=1.5.7"],
+  ["reddit", "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit&v=1.49.2"],
   ["clarity", "https://c.clarity.ms/c.gif"],
   ["segment", "https://api.segment.io/v1/pixel/page"],
   ["mixpanel", "https://api-js.mixpanel.com/track/"],
