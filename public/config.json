@@ -72,7 +72,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/3.0.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -336,7 +336,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/3.0.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -596,7 +596,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/3.0.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
