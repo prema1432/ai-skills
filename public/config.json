@@ -12,35 +12,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -60,7 +60,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -72,7 +72,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -80,27 +80,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -108,15 +108,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -124,31 +124,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -156,51 +156,51 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "adobe-dtm",
@@ -208,11 +208,11 @@
         },
         {
           "name": "adobe-appmeasurement",
-          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.9.0"
+          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js"
         },
         {
           "name": "adobe-target",
-          "url": "https://assets.adobetarget.com/at-1.8.0.js?v=1.8.0"
+          "url": "https://assets.adobetarget.com/at.js"
         },
         {
           "name": "jquery",
@@ -228,7 +228,7 @@
         },
         {
           "name": "datadog-rum",
-          "url": "https://www.datadoghq-browser-agent.com/datadog-rum-v3.js?v=3.6.13"
+          "url": "https://www.datadoghq-browser-agent.com/datadog-rum.js"
         },
         {
           "name": "ga-classic",
@@ -240,27 +240,27 @@
         },
         {
           "name": "meta-fbevents",
-          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.15"
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=5.2.1"
         },
         {
           "name": "tiktok-sdk",
-          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
+          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "splitio",
-          "url": "https://events.split.io/api/events/beacon/10.22.0"
+          "url": "https://events.split.io/api/events/beacon"
         }
       ]
     },
@@ -280,35 +280,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -328,7 +328,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -340,7 +340,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -348,27 +348,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -376,15 +376,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -392,31 +392,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -424,63 +424,63 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "cookiebot",
-          "url": "https://consent.cookiebot.com/uc.js?cbid=88001122-3344-5566-7788-99aabbccddee&v=1.0.0"
+          "url": "https://consent.cookiebot.com/uc.js?cbid=88001122-3344-5566-7788-99aabbccddee"
         },
         {
           "name": "adobe-appmeasurement",
-          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.9.0"
+          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js"
         },
         {
           "name": "adobe-visitorapi",
-          "url": "https://assets.adobedtm.com/libs/VisitorAPI-3.1.2.min.js?v=3.1.2"
+          "url": "https://assets.adobedtm.com/libs/VisitorAPI.min.js"
         },
         {
           "name": "jquery",
@@ -496,7 +496,7 @@
         },
         {
           "name": "braze-websdk",
-          "url": "https://js.appboycdn.com/web-sdk/2.5/braze.min.js?v=2.5.1"
+          "url": "https://js.appboycdn.com/web-sdk/braze.min.js"
         },
         {
           "name": "ua-analytics",
@@ -504,27 +504,27 @@
         },
         {
           "name": "meta-fbevents",
-          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.15"
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=5.2.1"
         },
         {
           "name": "tiktok-sdk",
-          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
+          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "splitio",
-          "url": "https://events.split.io/api/events/beacon/10.22.0"
+          "url": "https://events.split.io/api/events/beacon"
         }
       ]
     },
@@ -544,35 +544,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -592,7 +592,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -604,7 +604,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -612,27 +612,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -640,15 +640,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -656,31 +656,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -688,67 +688,67 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "usercentrics",
-          "url": "https://app.usercentrics.eu/browser-ui/2.45.0/loader.js"
+          "url": "https://app.usercentrics.eu/latest/main.js"
         },
         {
           "name": "didomi",
-          "url": "https://sdk.privacy-center.org/v1/loader.js?v=1.0.0"
+          "url": "https://sdk.privacy-center.org/loader.js"
         },
         {
           "name": "adobe-target",
-          "url": "https://assets.adobetarget.com/at-1.8.0.js?v=1.8.0"
+          "url": "https://assets.adobetarget.com/at.js"
         },
         {
           "name": "aep-alloy",
-          "url": "https://cdn1.adoberesources.net/alloy/2.6.0/alloy.min.js"
+          "url": "https://cdn1.adoberesources.net/alloy/alloy.min.js"
         },
         {
           "name": "jquery",
@@ -760,27 +760,27 @@
         },
         {
           "name": "axios",
-          "url": "https://cdn.jsdelivr.net/npm/axios@0.21.1/dist/axios.min.js"
+          "url": "https://cdn.jsdelivr.net/npm/axios@0.18.0/dist/axios.min.js"
         },
         {
           "name": "auth0-spa-js",
-          "url": "https://cdn.auth0.com/js/auth0-spa-js/1.13/auth0-spa-js.production.js"
+          "url": "https://cdn.auth0.com/js/auth0/8.11.0/auth0.min.js"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "splitio",
-          "url": "https://events.split.io/api/events/beacon/10.22.0"
+          "url": "https://events.split.io/api/events/beacon"
         }
       ]
     },
@@ -800,19 +800,19 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -832,7 +832,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -844,7 +844,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -852,27 +852,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -880,15 +880,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -896,31 +896,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -928,83 +928,83 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "marketo",
-          "url": "https://munchkin.marketo.net/150/munchkin.js"
+          "url": "https://munchkin.marketo.net/munchkin.js"
         },
         {
           "name": "pardot",
-          "url": "https://pi.pardot.com/pd.js?v=3.0"
+          "url": "https://pi.pardot.com/pd.js"
         },
         {
           "name": "eloqua",
-          "url": "https://img.en25.com/i/elqCfg.min.js?v=1.0"
+          "url": "https://img.en25.com/i/elqCfg.min.js"
         },
         {
           "name": "adroll",
-          "url": "https://s.adroll.com/j/roundtrip.js?v=1.0.0"
+          "url": "https://s.adroll.com/j/roundtrip.js"
         },
         {
           "name": "mediamath",
-          "url": "https://pixel.mathtag.com/event/js?v=1.0.0"
+          "url": "https://pixel.mathtag.com/event/js"
         },
         {
           "name": "stackadapt",
-          "url": "https://tags.srv.stackadapt.com/events.js?v=1.0.0"
+          "url": "https://tags.srv.stackadapt.com/events.js"
         },
         {
           "name": "quantcast-choice",
-          "url": "https://quantcast.mgr.consensu.org/cmp.js?v=1.1.0"
+          "url": "https://quantcast.mgr.consensu.org/cmp.js"
         },
         {
           "name": "ensighten",
-          "url": "https://nexus.ensighten.com/aiskill/prod/Bootstrap.js?v=1.0"
+          "url": "https://nexus.ensighten.com/aiskill/prod/Bootstrap.js"
         },
         {
           "name": "tagcommander",
-          "url": "https://cdn.tagcommander.com/1000/tc_aiskill_1.js?v=1.0"
+          "url": "https://cdn.tagcommander.com/1000/tc_aiskill_1.js"
         },
         {
           "name": "gtm-legacy",
@@ -1012,7 +1012,7 @@
         },
         {
           "name": "bugsnag",
-          "url": "https://d2wy8f7a9ursnm.cloudfront.net/v6/bugsnag.min.js?v=6.5.0"
+          "url": "https://d2wy8f7a9ursnm.cloudfront.net/bugsnag.min.js"
         },
         {
           "name": "rollbar",
@@ -1028,35 +1028,35 @@
         },
         {
           "name": "addthis",
-          "url": "https://su.addthis.com/red/usync?v=300"
+          "url": "https://su.addthis.com/red/usync"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         }
       ]
     },
@@ -1076,35 +1076,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1124,7 +1124,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -1136,7 +1136,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1144,27 +1144,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -1172,15 +1172,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -1188,31 +1188,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -1220,71 +1220,71 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "trustarc",
-          "url": "https://consent.trustarc.com/notice?domain=aiskill.com&c=teconsent&v=1.17"
+          "url": "https://consent.trustarc.com/notice?domain=aiskill.com&c=teconsent"
         },
         {
           "name": "adobe-appmeasurement",
-          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.9.0"
+          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js"
         },
         {
           "name": "adobe-visitorapi",
-          "url": "https://assets.adobedtm.com/libs/VisitorAPI-3.1.2.min.js?v=3.1.2"
+          "url": "https://assets.adobedtm.com/libs/VisitorAPI.min.js"
         },
         {
           "name": "datadog-rum",
-          "url": "https://www.datadoghq-browser-agent.com/datadog-rum-v3.js?v=3.6.13"
+          "url": "https://www.datadoghq-browser-agent.com/datadog-rum.js"
         },
         {
           "name": "datadog-intake",
-          "url": "https://browser-http-intake.logs.datadoghq.com/v1/input/aiskill?ddsource=browser&v=3.6.13"
+          "url": "https://browser-http-intake.logs.datadoghq.com/v1/input/aiskill?ddsource=browser"
         },
         {
           "name": "jquery",
@@ -1296,7 +1296,7 @@
         },
         {
           "name": "braze-websdk",
-          "url": "https://js.appboycdn.com/web-sdk/2.5/braze.min.js?v=2.5.1"
+          "url": "https://js.appboycdn.com/web-sdk/braze.min.js"
         },
         {
           "name": "polyfill-io",
@@ -1304,27 +1304,27 @@
         },
         {
           "name": "meta-fbevents",
-          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.15"
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=5.2.1"
         },
         {
           "name": "tiktok-sdk",
-          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
+          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         }
       ]
     },
@@ -1344,35 +1344,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1392,7 +1392,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -1404,7 +1404,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1412,27 +1412,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -1440,15 +1440,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -1456,31 +1456,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -1488,63 +1488,63 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "cookiebot",
-          "url": "https://consent.cookiebot.com/uc.js?cbid=88001122-3344-5566-7788-99aabbccddee&v=1.0.0"
+          "url": "https://consent.cookiebot.com/uc.js?cbid=88001122-3344-5566-7788-99aabbccddee"
         },
         {
           "name": "usercentrics",
-          "url": "https://app.usercentrics.eu/browser-ui/2.45.0/loader.js"
+          "url": "https://app.usercentrics.eu/latest/main.js"
         },
         {
           "name": "aep-alloy",
-          "url": "https://cdn1.adoberesources.net/alloy/2.6.0/alloy.min.js"
+          "url": "https://cdn1.adoberesources.net/alloy/alloy.min.js"
         },
         {
           "name": "auth0-spa-js",
-          "url": "https://cdn.auth0.com/js/auth0-spa-js/1.13/auth0-spa-js.production.js"
+          "url": "https://cdn.auth0.com/js/auth0/8.11.0/auth0.min.js"
         },
         {
           "name": "lodash",
@@ -1560,23 +1560,23 @@
         },
         {
           "name": "axios",
-          "url": "https://cdn.jsdelivr.net/npm/axios@0.21.1/dist/axios.min.js"
+          "url": "https://cdn.jsdelivr.net/npm/axios@0.18.0/dist/axios.min.js"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "yandex-metrica",
@@ -1600,35 +1600,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1648,7 +1648,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -1660,7 +1660,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1668,27 +1668,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -1696,15 +1696,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -1712,31 +1712,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -1744,47 +1744,47 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "adobe-dtm",
@@ -1792,19 +1792,19 @@
         },
         {
           "name": "didomi",
-          "url": "https://sdk.privacy-center.org/v1/loader.js?v=1.0.0"
+          "url": "https://sdk.privacy-center.org/loader.js"
         },
         {
           "name": "trustarc",
-          "url": "https://consent.trustarc.com/notice?domain=aiskill.com&c=teconsent&v=1.17"
+          "url": "https://consent.trustarc.com/notice?domain=aiskill.com&c=teconsent"
         },
         {
           "name": "ensighten",
-          "url": "https://nexus.ensighten.com/aiskill/prod/Bootstrap.js?v=1.0"
+          "url": "https://nexus.ensighten.com/aiskill/prod/Bootstrap.js"
         },
         {
           "name": "bugsnag",
-          "url": "https://d2wy8f7a9ursnm.cloudfront.net/v6/bugsnag.min.js?v=6.5.0"
+          "url": "https://d2wy8f7a9ursnm.cloudfront.net/bugsnag.min.js"
         },
         {
           "name": "rollbar",
@@ -1820,19 +1820,19 @@
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "yandex-metrica",
@@ -1856,35 +1856,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -1904,7 +1904,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -1916,7 +1916,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -1924,27 +1924,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -1952,15 +1952,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -1968,31 +1968,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -2000,55 +2000,55 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "adobe-target",
-          "url": "https://assets.adobetarget.com/at-1.8.0.js?v=1.8.0"
+          "url": "https://assets.adobetarget.com/at.js"
         },
         {
           "name": "adobe-analytics",
@@ -2068,11 +2068,11 @@
         },
         {
           "name": "braze-websdk",
-          "url": "https://js.appboycdn.com/web-sdk/2.5/braze.min.js?v=2.5.1"
+          "url": "https://js.appboycdn.com/web-sdk/braze.min.js"
         },
         {
           "name": "tagcommander",
-          "url": "https://cdn.tagcommander.com/1000/tc_aiskill_1.js?v=1.0"
+          "url": "https://cdn.tagcommander.com/1000/tc_aiskill_1.js"
         },
         {
           "name": "polyfill-io",
@@ -2080,19 +2080,19 @@
         },
         {
           "name": "meta-fbevents",
-          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.15"
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=5.2.1"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "yandex-metrica",
@@ -2116,35 +2116,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -2164,7 +2164,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -2176,7 +2176,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -2184,27 +2184,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -2212,15 +2212,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -2228,31 +2228,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -2260,67 +2260,67 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "adobe-appmeasurement",
-          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.9.0"
+          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js"
         },
         {
           "name": "adobe-visitorapi",
-          "url": "https://assets.adobedtm.com/libs/VisitorAPI-3.1.2.min.js?v=3.1.2"
+          "url": "https://assets.adobedtm.com/libs/VisitorAPI.min.js"
         },
         {
           "name": "adobe-target",
-          "url": "https://assets.adobetarget.com/at-1.8.0.js?v=1.8.0"
+          "url": "https://assets.adobetarget.com/at.js"
         },
         {
           "name": "aep-alloy",
-          "url": "https://cdn1.adoberesources.net/alloy/2.6.0/alloy.min.js"
+          "url": "https://cdn1.adoberesources.net/alloy/alloy.min.js"
         },
         {
           "name": "adobe-analytics",
@@ -2328,7 +2328,7 @@
         },
         {
           "name": "datadog-rum",
-          "url": "https://www.datadoghq-browser-agent.com/datadog-rum-v3.js?v=3.6.13"
+          "url": "https://www.datadoghq-browser-agent.com/datadog-rum.js"
         },
         {
           "name": "jquery",
@@ -2344,7 +2344,7 @@
         },
         {
           "name": "axios",
-          "url": "https://cdn.jsdelivr.net/npm/axios@0.21.1/dist/axios.min.js"
+          "url": "https://cdn.jsdelivr.net/npm/axios@0.18.0/dist/axios.min.js"
         },
         {
           "name": "handlebars",
@@ -2356,11 +2356,11 @@
         },
         {
           "name": "auth0-spa-js",
-          "url": "https://cdn.auth0.com/js/auth0-spa-js/1.13/auth0-spa-js.production.js"
+          "url": "https://cdn.auth0.com/js/auth0/8.11.0/auth0.min.js"
         },
         {
           "name": "braze-websdk",
-          "url": "https://js.appboycdn.com/web-sdk/2.5/braze.min.js?v=2.5.1"
+          "url": "https://js.appboycdn.com/web-sdk/braze.min.js"
         },
         {
           "name": "polyfill-io",
@@ -2368,23 +2368,23 @@
         },
         {
           "name": "meta-fbevents",
-          "url": "https://connect.facebook.net/en_US/fbevents.js?v=2.9.15"
+          "url": "https://connect.facebook.net/en_US/fbevents.js?v=5.2.1"
         },
         {
           "name": "tiktok-sdk",
-          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
+          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "yandex-metrica",
@@ -2408,35 +2408,35 @@
         },
         {
           "name": "meta",
-          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView&v=2.9.156"
+          "url": "https://www.facebook.com/tr?id=880011223344556&ev=PageView"
         },
         {
           "name": "amazon-ads",
-          "url": "https://s.amazon-adsystem.com/iu3/2.0.1?pid=aiskillmain"
+          "url": "https://s.amazon-adsystem.com/iu3?pid=aiskillmain"
         },
         {
           "name": "tiktok",
-          "url": "https://analytics.tiktok.com/api/v2/pixel?context.library.version=1.0.41"
+          "url": "https://analytics.tiktok.com/api/v2/pixel"
         },
         {
           "name": "pinterest",
-          "url": "https://ct.pinterest.com/v3/4.2.0/?tid=2612345678901&event=pagevisit"
+          "url": "https://ct.pinterest.com/v3/?tid=2612345678901&event=pagevisit"
         },
         {
           "name": "bing",
-          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2.45"
+          "url": "https://bat.bing.com/action/0?ti=88001122&Ver=2"
         },
         {
           "name": "x",
-          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter&v=1.0.0"
+          "url": "https://t.co/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "snap",
-          "url": "https://tr.snapchat.com/p/1.4.0"
+          "url": "https://tr.snapchat.com/p"
         },
         {
           "name": "reddit",
-          "url": "https://alb.reddit.com/rp.gif/1.0.2?id=t2_aiskill&event=PageVisit"
+          "url": "https://alb.reddit.com/rp.gif?id=t2_aiskill&event=PageVisit"
         },
         {
           "name": "clarity",
@@ -2456,7 +2456,7 @@
         },
         {
           "name": "posthog",
-          "url": "https://us.i.posthog.com/e/"
+          "url": "https://us-assets.i.posthog.com/static/array.js?v=1.57.1"
         },
         {
           "name": "heap",
@@ -2468,7 +2468,7 @@
         },
         {
           "name": "matomo",
-          "url": "https://aiskill.matomo.cloud/1.8.0/matomo.php?idsite=1&rec=1"
+          "url": "https://aiskill.matomo.cloud/1.10.1/matomo.php?idsite=1&rec=1"
         },
         {
           "name": "plausible",
@@ -2476,27 +2476,27 @@
         },
         {
           "name": "hubspot",
-          "url": "https://track.hubspot.com/__ptq.gif/1.1.3"
+          "url": "https://js.hs-scripts.com/aiskill.js?v=11.1.22"
         },
         {
           "name": "klaviyo",
-          "url": "https://a.klaviyo.com/onsite/track?company_id=aiskill&v=1.0.0"
+          "url": "https://a.klaviyo.com/api/track"
         },
         {
           "name": "criteo",
-          "url": "https://sslwidget.criteo.com/event/4.8.1?event=purchase"
+          "url": "https://sslwidget.criteo.com/event?event=purchase"
         },
         {
           "name": "taboola",
-          "url": "https://trc.taboola.com/aiskill-main/log/3/unip?v=1.2.0"
+          "url": "https://trc.taboola.com/aiskill-main/log/3/unip"
         },
         {
           "name": "outbrain",
-          "url": "https://widgets.outbrain.com/outbrain.js?v=1.8.0"
+          "url": "https://widgets.outbrain.com/outbrain.js"
         },
         {
           "name": "quora",
-          "url": "https://q.quora.com/_/ad/aiskillmain/pixel?v=1.0.0"
+          "url": "https://q.quora.com/_/ad/aiskillmain/pixel"
         },
         {
           "name": "contentsquare",
@@ -2504,15 +2504,15 @@
         },
         {
           "name": "mouseflow",
-          "url": "https://cdn.mouseflow.com/projects/aiskill.js?v=1.5.0"
+          "url": "https://cdn.mouseflow.com/projects/aiskill.js"
         },
         {
           "name": "crazyegg",
-          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js?v=5.9.0"
+          "url": "https://script.crazyegg.com/pages/scripts/0099/8899.js"
         },
         {
           "name": "intercom",
-          "url": "https://widget.intercom.io/widget/aiskill?v=5.0.0"
+          "url": "https://widget.intercom.io/widget/aiskill"
         },
         {
           "name": "adobe",
@@ -2520,31 +2520,31 @@
         },
         {
           "name": "tealium",
-          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js?utv=ut4.38.20200115"
+          "url": "https://tags.tiqcdn.com/utag/aiskill/main/prod/utag.js"
         },
         {
           "name": "doubleclick",
-          "url": "https://ad.doubleclick.net/activity;src=8800112;ord=1;v=1.0.0"
+          "url": "https://ad.doubleclick.net/activity;src=8800112"
         },
         {
           "name": "yahoo",
-          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000&v=1.5.0"
+          "url": "https://sp.analytics.yahoo.com/sp.pl?a=1000"
         },
         {
           "name": "trade-desk",
-          "url": "https://insight.adsrvr.org/track/up?adv=aiskill&upid=aiskillmain&upv=1.1.0"
+          "url": "https://insight.adsrvr.org/track/pxl/"
         },
         {
           "name": "optimizely",
-          "url": "https://cdn.optimizely.com/js/8800112233.js?v=0.105.0"
+          "url": "https://cdn.optimizely.com/js/8800112233.js"
         },
         {
           "name": "vwo",
-          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js?v=6.0"
+          "url": "https://dev.visualwebsiteoptimizer.com/lib/8800112.js"
         },
         {
           "name": "luckyorange",
-          "url": "https://tools.luckyorange.com/core/lo.js?v=2.0.0"
+          "url": "https://tools.luckyorange.com/core/lo.js"
         },
         {
           "name": "newrelic",
@@ -2552,63 +2552,63 @@
         },
         {
           "name": "sentry",
-          "url": "https://browser.sentry-cdn.com/5.15.5/bundle.min.js"
+          "url": "https://browser.sentry-cdn.com/8.20.0/bundle.min.js"
         },
         {
           "name": "onesignal",
-          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=15.16.0"
+          "url": "https://cdn.onesignal.com/sdks/OneSignalSDK.js?v=3.8.0"
         },
         {
           "name": "chartbeat",
-          "url": "https://static.chartbeat.com/js/chartbeat.js?v=2.4.0"
+          "url": "https://static.chartbeat.com/js/chartbeat.js"
         },
         {
           "name": "parsely",
-          "url": "https://cdn.parsely.com/keys/aiskill/p.js?v=2.0.0"
+          "url": "https://cdn.parsely.com/keys/aiskill/p.js"
         },
         {
           "name": "quantcast",
-          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif?v=1.0.0"
+          "url": "https://pixel.quantserve.com/pixel/p-aiskill.gif"
         },
         {
           "name": "comscore",
-          "url": "https://sb.scorecardresearch.com/b/5.2.0?c1=2&c2=aiskill"
+          "url": "https://sb.scorecardresearch.com/b?c1=2&c2=aiskill"
         },
         {
           "name": "gemius",
-          "url": "https://gatr.hit.gemius.pl/gstream.js?v=1.0"
+          "url": "https://gatr.hit.gemius.pl/gstream.js"
         },
         {
           "name": "piano",
-          "url": "https://cdn.piano.io/api/tinypass.min.js?v=1.54.0"
+          "url": "https://cdn.piano.io/api/tinypass.min.js"
         },
         {
           "name": "branch-io",
-          "url": "https://cdn.branch.io/branch-2.52.0.min.js"
+          "url": "https://cdn.branch.io/branch.min.js"
         },
         {
           "name": "appsflyer",
-          "url": "https://websdk.appsflyer.com/?v=6.9.1"
+          "url": "https://websdk.appsflyer.com/"
         },
         {
           "name": "adjust",
-          "url": "https://app.adjust.com/impression?v=4.28.0"
+          "url": "https://app.adjust.com/impression"
         },
         {
           "name": "onetrust",
-          "url": "https://cdn.cookielaw.org/scripttemplates/5.11.0/otSDKStub.js"
+          "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
         },
         {
           "name": "cookiebot",
-          "url": "https://consent.cookiebot.com/uc.js?cbid=88001122-3344-5566-7788-99aabbccddee&v=1.0.0"
+          "url": "https://consent.cookiebot.com/uc.js?cbid=88001122-3344-5566-7788-99aabbccddee"
         },
         {
           "name": "quantcast-choice",
-          "url": "https://quantcast.mgr.consensu.org/cmp.js?v=1.1.0"
+          "url": "https://quantcast.mgr.consensu.org/cmp.js"
         },
         {
           "name": "adobe-appmeasurement",
-          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js?v=2.9.0"
+          "url": "https://assets.adobedtm.com/libs/AppMeasurement.min.js"
         },
         {
           "name": "adobe-analytics",
@@ -2616,7 +2616,7 @@
         },
         {
           "name": "datadog-intake",
-          "url": "https://browser-http-intake.logs.datadoghq.com/v1/input/aiskill?ddsource=browser&v=3.6.13"
+          "url": "https://browser-http-intake.logs.datadoghq.com/v1/input/aiskill?ddsource=browser"
         },
         {
           "name": "jquery",
@@ -2632,23 +2632,23 @@
         },
         {
           "name": "addthis",
-          "url": "https://su.addthis.com/red/usync?v=300"
+          "url": "https://su.addthis.com/red/usync"
         },
         {
           "name": "tiktok-sdk",
-          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01&v=1.1.0"
+          "url": "https://analytics.tiktok.com/i18n/pixel/sdk.js?sdkid=AISKILLTT01"
         },
         {
           "name": "google-ads",
-          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210&v=1.4.0"
+          "url": "https://www.googleadservices.com/pagead/viewthroughconversion/965497210/?google_conversion_id=965497210"
         },
         {
           "name": "linkedin",
-          "url": "https://px.ads.linkedin.com/collect/1.2.0?pid=aiskill&conversionId=8800112"
+          "url": "https://px.ads.linkedin.com/collect/?pid=aiskill&conversionId=8800112"
         },
         {
           "name": "twitter",
-          "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+          "url": "https://analytics.twitter.com/i/adsct?txn_id=aiskill&p_id=Twitter"
         },
         {
           "name": "yandex-metrica",
