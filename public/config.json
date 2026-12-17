@@ -257,6 +257,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "splitio",
+          "url": "https://events.split.io/api/events/beacon/10.22.0"
         }
       ]
     },
@@ -517,6 +521,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "splitio",
+          "url": "https://events.split.io/api/events/beacon/10.22.0"
         }
       ]
     },
@@ -769,6 +777,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.0.7?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "splitio",
+          "url": "https://events.split.io/api/events/beacon/10.22.0"
         }
       ]
     },
@@ -1041,6 +1053,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "matomo",
+          "url": "https://aiskill.matomo.cloud/3.9.1/matomo.php?idsite=1&rec=1"
         }
       ]
     },
@@ -1305,6 +1321,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "matomo",
+          "url": "https://aiskill.matomo.cloud/3.9.1/matomo.php?idsite=1&rec=1"
         }
       ]
     },
@@ -1553,6 +1573,14 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "matomo",
+          "url": "https://aiskill.matomo.cloud/3.9.1/matomo.php?idsite=1&rec=1"
+        },
+        {
+          "name": "yandex-metrica",
+          "url": "https://mc.yandex.ru/metrika/tag.js/5.0.1"
         }
       ]
     },
@@ -1801,6 +1829,14 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "matomo",
+          "url": "https://aiskill.matomo.cloud/3.9.1/matomo.php?idsite=1&rec=1"
+        },
+        {
+          "name": "yandex-metrica",
+          "url": "https://mc.yandex.ru/metrika/tag.js/5.0.1"
         }
       ]
     },
@@ -2057,6 +2093,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "yandex-metrica",
+          "url": "https://mc.yandex.ru/metrika/tag.js/5.0.1"
         }
       ]
     },
@@ -2345,6 +2385,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "yandex-metrica",
+          "url": "https://mc.yandex.ru/metrika/tag.js/5.0.1"
         }
       ]
     },
@@ -2605,6 +2649,10 @@
         {
           "name": "twitter",
           "url": "https://analytics.twitter.com/i/adsct/2.4.14?txn_id=aiskill&p_id=Twitter"
+        },
+        {
+          "name": "yandex-metrica",
+          "url": "https://mc.yandex.ru/metrika/tag.js/5.0.1"
         }
       ]
     }
