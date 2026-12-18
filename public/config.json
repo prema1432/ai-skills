@@ -281,6 +281,10 @@
         {
           "name": "rollbar",
           "url": "https://cdn.rollbar.com/rollbarjs/refs/tags/v2.14.0/rollbar.min.js"
+        },
+        {
+          "name": "hotjar",
+          "url": "https://static.hotjar.com/c/hotjar-3999888.js?sv=6"
         }
       ]
     },
