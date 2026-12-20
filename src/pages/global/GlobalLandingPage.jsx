@@ -9,7 +9,7 @@ import {
 } from "../../components/animations/MotionPrimitives.jsx";
 import { SafeImage } from "../../components/common/SafeImage.jsx";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle.js";
-import { REGIONS, regionHref } from "../../regions.js";
+import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
 import { deployedAtLabel, getDeployedAtIso } from "../../utils/formatters.js";
 
 const COUNTRY_SHOWCASE = {
@@ -79,13 +79,15 @@ export function GlobalLandingPage() {
                 aria-label="Region"
                 value="global"
                 onChange={(event) => {
-                  if (event.target.value !== "global") {
-                    navigate(regionHref(event.target.value, "/"));
+                  const val = event.target.value;
+                  if (val !== "global") {
+                    rememberRegion(val);
+                    navigate(regionHref(val, "/"));
                   }
                 }}
                 className="rounded-xl border border-white/15 bg-slate-900 px-3 py-1.5 text-xs font-medium text-white outline-none focus:ring-2 focus:ring-sky-400"
               >
-                <option value="global">Global Selection (/)</option>
+                <option value="global">Global Selection (/global)</option>
                 {REGIONS.map((r) => (
                   <option key={r.id} value={r.id}>
                     {r.flag} {r.name} — {r.sector}
@@ -170,6 +172,7 @@ export function GlobalLandingPage() {
                   <div className="px-5 pb-5">
                     <Link
                       to={`/${region.id}/`}
+                      onClick={() => rememberRegion(region.id)}
                       className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-3 text-sm font-semibold transition ${meta.btnCls}`}
                     >
                       Explore {region.name} ({region.currency})

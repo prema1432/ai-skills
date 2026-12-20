@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Globe, Menu, X } from "lucide-react";
-import { REGIONS, regionHref } from "../../regions.js";
+import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
 import { deployedAtLabel, getDeployedAtIso } from "../../utils/formatters.js";
 
 const NAV_STYLES = {
@@ -72,9 +72,10 @@ export function CountryNav({ region, navItems, logoIcon }) {
   function handleRegionChange(event) {
     const val = event.target.value;
     if (val === "global") {
-      navigate("/");
+      navigate("/global");
       return;
     }
+    rememberRegion(val);
     navigate(regionHref(val, "/"));
   }
 
