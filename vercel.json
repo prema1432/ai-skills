@@ -1,5 +1,9 @@
 {
   "rewrites": [
+    { "source": "/robots.txt", "destination": "/api/seo?kind=robots" },
+    { "source": "/sitemap.xml", "destination": "/api/seo?kind=index" },
+    { "source": "/global-sitemap.xml", "destination": "/api/seo?kind=global" },
+    { "source": "/:region/sitemap.xml", "destination": "/api/seo?kind=region&region=:region" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

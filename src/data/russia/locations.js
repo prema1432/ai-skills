@@ -1,0 +1,42 @@
+export const RUSSIA_LOCATIONS = [
+  {
+    id: "moscow-svo",
+    city: "Moscow",
+    label: "Moscow · Sheremetyevo Airport (SVO)",
+    address: "Terminal B Arrival Lounge, Khimki, Moscow Oblast",
+    hours: "24/7 Curbside Delivery",
+    phone: "+7 (495) 555-0192",
+  },
+  {
+    id: "moscow-city",
+    city: "Moscow",
+    label: "Moscow · Moscow-City Business Hub",
+    address: "10 Presnenskaya Embankment, Moscow 123112",
+    hours: "Daily 07:00 – 23:00 MSK",
+    phone: "+7 (495) 555-0140",
+  },
+  {
+    id: "spb-pulkovo",
+    city: "Saint Petersburg",
+    label: "Saint Petersburg · Pulkovo Airport (LED)",
+    address: "41 Pulkovskoye Hwy, Saint Petersburg 196140",
+    hours: "24/7 Keyless Fleet Pickup",
+    phone: "+7 (812) 555-0188",
+  },
+  {
+    id: "sochi-aer",
+    city: "Sochi",
+    label: "Sochi · Adler Airport & Rosa Khutor",
+    address: "Adler District, Sochi, Krasnodar Krai 354355",
+    hours: "Daily 06:00 – 23:30 MSK",
+    phone: "+7 (862) 555-0117",
+  },
+  {
+    id: "kazan-hub",
+    city: "Kazan",
+    label: "Kazan · Millennium Square Depot",
+    address: "2 Baumana St, Kazan, Tatarstan 420111",
+    hours: "Daily 08:00 – 22:00 MSK",
+    phone: "+7 (843) 555-0165",
+  },
+];
