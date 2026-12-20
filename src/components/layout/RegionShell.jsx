@@ -8,9 +8,6 @@ import { CountryNav } from "../navigation/CountryNav.jsx";
 const FOOTER_THEMES = {
   us: "bg-slate-900 text-slate-300 border-t border-sky-900/40",
   india: "bg-emerald-950 text-emerald-100/80 border-t border-emerald-800/40",
-  canada: "bg-zinc-950 text-zinc-300 border-t border-amber-500/20",
-  australia: "bg-indigo-950 text-indigo-100/80 border-t border-violet-800/40",
-  russia: "bg-black text-zinc-400 border-t border-zinc-800",
 };
 
 const CURRENT_YEAR = new Date().getFullYear();

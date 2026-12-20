@@ -21,30 +21,6 @@ const BANNER_THEMES = {
     cardBg: "border-emerald-100 bg-emerald-50/50",
     toggleOn: "bg-emerald-600",
   },
-  canada: {
-    wrap: "border-amber-400/40 bg-zinc-950/95 text-white shadow-2xl shadow-black/40",
-    badge: "bg-zinc-900 text-amber-300 border border-amber-400/30",
-    primaryBtn: "bg-amber-400 text-zinc-950 hover:bg-amber-300",
-    secondaryBtn: "border border-zinc-700 bg-zinc-900 text-zinc-100 hover:border-amber-400/50",
-    cardBg: "border-zinc-800 bg-zinc-900/80",
-    toggleOn: "bg-amber-400",
-  },
-  australia: {
-    wrap: "border-violet-200 bg-white/95 text-indigo-950 shadow-2xl shadow-violet-950/15",
-    badge: "bg-violet-50 text-violet-700 border border-violet-200",
-    primaryBtn: "bg-gradient-to-r from-violet-600 to-blue-600 text-white hover:opacity-95",
-    secondaryBtn: "border border-violet-200 bg-white text-violet-900 hover:bg-violet-50",
-    cardBg: "border-violet-100 bg-violet-50/50",
-    toggleOn: "bg-violet-600",
-  },
-  russia: {
-    wrap: "border-red-500/35 bg-zinc-950/95 text-white shadow-2xl shadow-black/60",
-    badge: "bg-red-600/20 text-red-400 border border-red-500/30",
-    primaryBtn: "bg-red-600 text-white hover:bg-red-500",
-    secondaryBtn: "border border-zinc-700 bg-zinc-900 text-zinc-200 hover:border-red-500/50",
-    cardBg: "border-zinc-800 bg-zinc-900/90",
-    toggleOn: "bg-red-600",
-  },
 };
 
 function buildInitialMap(config, existing) {

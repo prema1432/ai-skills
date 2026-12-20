@@ -34,27 +34,6 @@ html[data-region="india"] body {
   color: #062822;
 }
 
-/* 3. Canada — Real Estate (White, Charcoal & Gold) */
-html[data-region="canada"],
-html[data-region="canada"] body {
-  background-color: #faf9f6;
-  color: #18181b;
-}
-
-/* 4. Australia — LMT LMS (Purple, Blue & White) */
-html[data-region="australia"],
-html[data-region="australia"] body {
-  background-color: #f8f7ff;
-  color: #1e1b4b;
-}
-
-/* 5. Russia — Car Booking (Black, White & Red) */
-html[data-region="russia"],
-html[data-region="russia"] body {
-  background-color: #09090b;
-  color: #fafafa;
-}
-
 .font-display {
   font-family: var(--font-display);
 }

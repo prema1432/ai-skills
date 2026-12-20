@@ -28,31 +28,10 @@ const COUNTRY_SHOWCASE = {
     accentCls: "from-emerald-500/20 to-sky-500/20 border-emerald-400/30",
     btnCls: "bg-emerald-500 hover:bg-emerald-400 text-emerald-950",
   },
-  canada: {
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-    tagline: "Residential Estates, AAA Commercial Towers, Agents & Property Comparison.",
-    palette: "White · Charcoal · Gold",
-    accentCls: "from-amber-500/20 to-zinc-500/20 border-amber-400/30",
-    btnCls: "bg-amber-400 hover:bg-amber-300 text-zinc-950",
-  },
-  australia: {
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
-    tagline: "Accredited Tech & HealthTech Courses, Student Dashboard & Learning Paths.",
-    palette: "Purple · Blue · White",
-    accentCls: "from-violet-500/20 to-blue-500/20 border-violet-400/30",
-    btnCls: "bg-violet-500 hover:bg-violet-400 text-white",
-  },
-  russia: {
-    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
-    tagline: "Instant Fleet Search, Executive AWD Sedans, Winter SUVs & Online Checkout.",
-    palette: "Black · White · Red",
-    accentCls: "from-red-500/20 to-zinc-500/20 border-red-400/30",
-    btnCls: "bg-red-600 hover:bg-red-500 text-white",
-  },
 };
 
 export function GlobalLandingPage() {
-  useDocumentTitle("Global Country Selection", "Select one of five independent country-specific industry websites.", "global", "Global Multi-Industry Platform");
+  useDocumentTitle("Global Country Selection", "Select one of two independent country-specific industry websites.", "global", "Global Multi-Industry Platform");
   usePageMetricsLogger({ regionId: "global", currency: "ALL", pageCount: REGIONS.length });
   const navigate = useNavigate();
   const deployedIso = getDeployedAtIso();
@@ -72,7 +51,7 @@ export function GlobalLandingPage() {
               </span>
               <div>
                 <p className="font-display text-base font-bold leading-none text-white">Global Country Hub</p>
-                <p className="text-[11px] uppercase tracking-[0.16em] text-slate-400">5 Independent Industry Platforms</p>
+                <p className="text-[11px] uppercase tracking-[0.16em] text-slate-400">2 Independent Industry Platforms</p>
               </div>
             </div>
 
@@ -132,7 +111,7 @@ export function GlobalLandingPage() {
             </motion.p>
           </div>
 
-          <StaggerContainer immediate className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <StaggerContainer immediate className="mt-12 grid gap-6 md:grid-cols-2">
             {REGIONS.map((region) => {
               const meta = COUNTRY_SHOWCASE[region.id];
               return (
@@ -141,7 +120,7 @@ export function GlobalLandingPage() {
                   className={`group flex flex-col justify-between overflow-hidden rounded-3xl border bg-gradient-to-b from-slate-900/90 to-slate-950 p-1 shadow-2xl transition hover:-translate-y-1.5 ${meta.accentCls}`}
                 >
                   <div>
-                    <div className="relative h-52 overflow-hidden rounded-[20px]">
+                    <div className="relative h-60 overflow-hidden rounded-[20px]">
                       <SafeImage
                         src={meta.image}
                         alt={`${region.name} — ${region.sector}`}

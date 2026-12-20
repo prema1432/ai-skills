@@ -20,9 +20,6 @@ export function deployedAtLabel(iso = getDeployedAtIso()) {
 const CURRENCY_LOCALES = {
   USD: "en-US",
   INR: "en-IN",
-  CAD: "en-CA",
-  AUD: "en-AU",
-  RUB: "ru-RU",
 };
 
 export function formatCurrency(amount, currency = "USD") {
@@ -36,6 +33,3 @@ export function formatCurrency(amount, currency = "USD") {
 
 export const formatINR = (amount) => formatCurrency(amount, "INR");
 export const formatUSD = (amount) => formatCurrency(amount, "USD");
-export const formatCAD = (amount) => formatCurrency(amount, "CAD");
-export const formatAUD = (amount) => formatCurrency(amount, "AUD");
-export const formatRUB = (amount) => formatCurrency(amount, "RUB");
