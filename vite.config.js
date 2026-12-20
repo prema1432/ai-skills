@@ -41,4 +41,17 @@ export default defineConfig({
   define: {
     __DEPLOYED_AT__: JSON.stringify(deployedAt),
   },
+  build: {
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes('node_modules')) return undefined
+          if (id.includes('framer-motion') || id.includes('motion-')) return 'motion'
+          if (id.includes('lucide-react')) return 'icons'
+          if (id.includes('react-hook-form')) return 'forms'
+          return 'vendor'
+        },
+      },
+    },
+  },
 })
