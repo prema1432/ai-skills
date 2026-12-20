@@ -9,6 +9,7 @@ import {
 } from "../../components/animations/MotionPrimitives.jsx";
 import { SafeImage } from "../../components/common/SafeImage.jsx";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle.js";
+import { usePageMetricsLogger } from "../../hooks/usePageMetricsLogger.js";
 import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
 import { deployedAtLabel, getDeployedAtIso } from "../../utils/formatters.js";
 
@@ -52,6 +53,7 @@ const COUNTRY_SHOWCASE = {
 
 export function GlobalLandingPage() {
   useDocumentTitle("Global Country Selection", "Select one of five independent country-specific industry websites.", "global", "Global Multi-Industry Platform");
+  usePageMetricsLogger({ regionId: "global", currency: "ALL", pageCount: REGIONS.length });
   const navigate = useNavigate();
   const deployedIso = getDeployedAtIso();
 

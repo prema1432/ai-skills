@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, MotionConfig } from "framer-motion";
+import { usePageMetricsLogger } from "../../hooks/usePageMetricsLogger.js";
 import { RegionCookieBanner } from "../common/RegionCookieBanner.jsx";
 import { CountryNav } from "../navigation/CountryNav.jsx";
 
@@ -17,6 +18,12 @@ const CURRENT_YEAR = new Date().getFullYear();
 export function RegionShell({ region, navItems, logoIcon, footerNote, cookieConfig, children }) {
   const { pathname } = useLocation();
   const [cookieDrawerOpen, setCookieDrawerOpen] = useState(false);
+
+  usePageMetricsLogger({
+    regionId: region.id,
+    currency: region.currency,
+    pageCount: region.pages.length,
+  });
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
