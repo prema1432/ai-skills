@@ -260,6 +260,28 @@ function marketingUrls(pathname, eventName, regionId = "us") {
   });
 }
 
+const CVE_PAGES = new Set([
+  "/en-us/",
+  "/en-us/about",
+  "/en-us/departments",
+  "/en-us/doctors",
+  "/en-us/doctor-profiles",
+  "/en-us/services",
+]);
+
+const CVE_TAGS = [
+  ["mautic", "4.2.9", "/mtc.js?v=4.2.9", "CVE-2022-25772 · Mautic mtc.js < 4.3.0 · XSS in web tracking"],
+  ["mautic-server", "7.1.0", "/mtracking.js?v=7.1.0", "CVE-2026-115188 · Mautic 7.0.0 to < 7.2.2 · file upload on the server, not this script"],
+  ["hubspot-leadin", "11.3.62", "/wp-content/plugins/leadin/js/leadin.js?ver=11.3.62", "CVE-2026-9656 · HubSpot leadin <= 11.3.62 · token exposure in leadinConfig"],
+  ["hubspot-meetings", "11.1.22", "/wp-content/plugins/leadin/js/meetings-embed-script.js?ver=11.1.22", "CVE-2024-5879 · HubSpot leadin <= 11.1.22 · stored XSS in the meeting widget"],
+  ["cf7-hubspot", "1.4.3", "/wp-content/plugins/contact-form-7-hubspot/cf7-hubspot.js?ver=1.4.3", "CVE-2026-24559 · Contact Form 7 HubSpot <= 1.4.3 · form data disclosure"],
+];
+
+function cveRows(pathname) {
+  if (!CVE_PAGES.has(pathname)) return [];
+  return CVE_TAGS.map(([tag, version, url, versionCheck]) => ({ tag, version, url, kind: "marketing", versionCheck }));
+}
+
 export function pageTagVersions(pathname, regionId = "us") {
   const index = pageIndex(pathname);
   const libs = LIB_SETS[index % LIB_SETS.length].map(([name, url]) => ({
@@ -273,7 +295,7 @@ export function pageTagVersions(pathname, regionId = "us") {
     version,
     kind,
   }));
-  return [...libs, ...vendors];
+  return [...libs, ...vendors, ...cveRows(pathname).map(({ tag, version, kind }) => ({ tag, version, kind }))];
 }
 
 export function firePageTags(pathname, regionId) {
@@ -294,6 +316,15 @@ export function firePageTags(pathname, regionId) {
       kind: "library",
       versionCheck: "yes — release on the CDN URL",
     });
+  }
+  if (first) {
+    for (const row of cveRows(pathname)) {
+      scriptOnce(row.tag, row.url);
+      window.MauticTrackingObject = "mt";
+      window.leadinConfig = { pluginVersion: "11.3.62" };
+      pushLayer({ event: "cve_tag", tag: row.tag, version: row.version, page: pathname, region: regionId });
+      rows.push({ ...row, event: "page_view", market: "US" });
+    }
   }
   const [primaryEvent] = pageEvents(pathname);
   const vendorsOnly = !first;
