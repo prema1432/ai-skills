@@ -25,7 +25,7 @@ export default {
       return new Response(out.body, {
         headers: {
           "Content-Type": out.type,
-          "Cache-Control": "public, max-age=3600",
+          "Cache-Control": "no-store, no-cache, must-revalidate",
         },
       });
     }

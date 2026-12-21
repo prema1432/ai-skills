@@ -11,6 +11,6 @@ export default function handler(req, res) {
     return;
   }
   res.setHeader("Content-Type", out.type);
-  res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+  res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate");
   res.end(out.body);
 }
