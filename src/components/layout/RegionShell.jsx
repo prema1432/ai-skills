@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, MotionConfig } from "framer-motion";
 import { usePageMetricsLogger } from "../../hooks/usePageMetricsLogger.js";
 import { usePageTags } from "../../hooks/usePageTags.js";
-import { regionSlug } from "../../regions.js";
+import { regionHref, regionSlug } from "../../regions.js";
 import { RegionCookieBanner } from "../common/RegionCookieBanner.jsx";
 import { CountryNav } from "../navigation/CountryNav.jsx";
 
