@@ -1,3 +1,5 @@
+import { vendorConsentGranted } from "../utils/cookies.js";
+
 // Scanner fixtures. Versions change by page path. Libraries use real old CDN releases.
 // Marketing pixels use legacy version tokens in the request URL.
 
@@ -25,8 +27,10 @@ const LIB_SETS = [
 ];
 
 const MARKETING = [
+  ["openx", (v) => `https://us-u.openx.net/w/${v}/pd?plm=6&ph=northgate`, ["1.0", "1.2", "2.0"]],
+  ["openx-sync", (v) => `https://us-u.openx.net/w/${v}/acj?auid=northgate`, ["1.0", "1.2", "2.0"]],
   ["facebook-pixel", (v) => `https://www.facebook.com/tr?id=100000000000001&ev=PageView&noscript=1&v=${v}`, ["2.9.33", "2.8.0", "2.7.12"]],
-  ["google-ads", (v) => `https://www.googleadservices.com/pagead/conversion/1000000001/?label=pageview&script=0&v=${v}`, ["1.48.0", "1.42.3", "1.35.2"]],
+  ["google-ads", (v) => `https://www.googleadservices.com/pagead/conversion/AW-987654321/?label=northgate_${v}&guid=ON&script=0&v=${v}`, ["1.48.0", "1.42.3", "1.35.2"]],
   ["bing-ads", (v) => `https://bat.bing.com/action/0?ti=1&Ver=${v}&evt=pageLoad`, ["2.0.8", "1.8.1", "1.5.4"]],
   ["tiktok", (v) => `https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=DEMO&context.library.version=${v}`, ["2.2.1", "1.19.0", "1.12.4"]],
   ["amazon-ad-tag", (v) => `https://s.amazon-adsystem.com/iu3?d=forester-did&ex-fargs=&v=${v}`, ["5.4.3", "4.9.1", "3.8.0"]],
@@ -45,10 +49,10 @@ const MARKETING = [
   ["addthis", (v) => `https://s7.addthis.com/js/${v}/addthis_widget.js`, ["300", "250", "202"]],
   ["adelphic-universal-pixel", (v) => `https://pixel.adelphic.net/pixel?id=demo&v=${v}`, ["2.1.0", "1.7.4", "1.2.1"]],
   ["adentifi-pixel", (v) => `https://px.adentifi.com/Pixels?id=demo&v=${v}`, ["3.2.0", "2.4.1", "1.5.0"]],
-  ["adform", (v) => `https://track.adform.net/Serving/TrackPoint/?pm=demo&v=${v}`, ["1.9.0", "1.4.2", "1.1.0"]],
-  ["adform-cookie-match", (v) => `https://track.adform.net/serving/cookie/match/?party=1&v=${v}`, ["1.8.1", "1.3.0", "0.9.2"]],
-  ["adform-pixel", (v) => `https://a1.adform.net/serving/scripts/trackpoint/async/?v=${v}`, ["2.0.4", "1.6.1", "1.2.0"]],
-  ["adform-trackpoint", (v) => `https://track.adform.net/Serving/TrackPoint/?pm=demo2&ADFPageName=page&v=${v}`, ["1.5.3", "1.2.0", "0.8.1"]],
+  ["adform", (v) => `https://track.adform.net/Serving/TrackPoint/?pm=1234567&ADFPageName=en-us&ADFdivider=%7C&v=${v}`, ["1.9.0", "1.4.2", "1.1.0"]],
+  ["adform-cookie-match", (v) => `https://track.adform.net/serving/cookie/match?party=1&v=${v}`, ["1.8.1", "1.3.0", "0.9.2"]],
+  ["adform-pixel", (v) => `https://s1.adform.net/banners/scripts/adx.js?v=${v}`, ["2.0.4", "1.6.1", "1.2.0"]],
+  ["adform-trackpoint", (v) => `https://track.adform.net/Serving/TrackPoint/?pm=1234567&ADFPageName=en-us&ADFdivider=%7C&tp=1&v=${v}`, ["1.5.3", "1.2.0", "0.8.1"]],
   ["adition-cookie-matching", (v) => `https://track.adition.com/match?v=${v}`, ["2.3.0", "1.9.1", "1.4.0"]],
   ["adobe-advertising-conversion", (v) => `https://pixel.everesttech.net/conversion?pid=demo&v=${v}`, ["3.4.1", "2.8.0", "2.1.5"]],
   ["adobe-advertising-rtd-tm", (v) => `https://cm.everesttech.net/cm?pid=demo&v=${v}`, ["2.6.0", "2.1.3", "1.7.0"]],
@@ -70,12 +74,12 @@ const MARKETING = [
 const ANALYTICS = [
   ["ga4", (v) => `https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO123&en=page_view&seg=1&lib=${v}`, ["2.9.4", "2.6.1", "2.2.0"]],
   ["gtm", (v) => `https://www.googletagmanager.com/gtm.js?id=GTM-DEMO01&l=dataLayer&v=${v}`, ["4.8.0", "3.9.2", "2.5.1"]],
-  ["adobe-analytics", (v) => `https://korutest.sc.omtrdc.net/b/ss/korutest/1/JS-${v}/s000000000?AQB=1&ndh=1&pe=lnk_o`, ["2.22.4", "2.17.0", "1.8.1"]],
+  ["adobe-analytics", (v) => `https://korutest.sc.omtrdc.net/b/ss/korutest/1/JS-${v}/s000000000?AQB=1&ndh=1&pe=lnk_o&pev2=page&pageName=home&mid=12345678901234567890123456789012345678`, ["2.22.4", "2.17.0", "1.8.1"]],
   ["hotjar", (v) => `https://static.hotjar.com/c/hotjar-${v}.js?sv=${v}`, ["6.1.0", "5.4.2", "4.9.1"]],
   ["microsoft-clarity", (v) => `https://www.clarity.ms/tag/demo?v=${v}`, ["0.8.5", "0.7.2", "0.6.1"]],
   ["mixpanel", (v) => `https://api.mixpanel.com/track/?ip=1&img=1&v=${v}&data=e30`, ["2.48.1", "2.40.0", "2.22.4"]],
   ["segment", (v) => `https://cdn.segment.com/analytics.js/v1/demo/analytics.min.js?v=${v}`, ["4.16.2", "4.1.8", "3.11.0"]],
-  ["amplitude", (v) => `https://api2.amplitude.com/2/httpapi?v=${v}`, ["8.21.0", "8.5.0", "7.2.1"]],
+  ["amplitude", (v) => `https://cdn.amplitude.com/libs/amplitude-${v}-min.gz.js`, ["8.21.0", "8.5.0", "7.2.1"]],
   ["heap", (v) => `https://heapanalytics.com/h?a=demo&v=${v}`, ["5.4.0", "4.9.1", "4.1.2"]],
   ["fullstory", (v) => `https://edge.fullstory.com/s/fs.js?v=${v}`, ["1.7.2", "1.5.0", "1.3.4"]],
   ["contentsquare", (v) => `https://t.contentsquare.net/uxa/demo.js?v=${v}`, ["1.12.0", "1.8.3", "1.4.1"]],
@@ -90,7 +94,7 @@ const ANALYTICS = [
 const PHARMA = [
   ["adobe-launch", (v) => `https://assets.adobedtm.com/launch-${v}.min.js`, ["2.9.0", "2.4.1", "1.8.3"]],
   ["cm360-floodlight", (v) => `https://ad.doubleclick.net/ddm/activity/src=1000;type=pharma;cat=page;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;npa=;gdpr=;ord=1;v=${v}`, ["9.4.1", "8.2.0", "7.6.3"]],
-  ["dv360", (v) => `https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1001/?guid=ON&script=0&v=${v}`, ["4.2.0", "3.8.1", "3.1.4"]],
+  ["dv360", (v) => `https://googleads.g.doubleclick.net/pagead/conversion/AW-987654321/?label=dv360_${v}&guid=ON&script=0&v=${v}`, ["4.2.0", "3.8.1", "3.1.4"]],
   ["deepintent", (v) => `https://match.deepintent.com/pixel?id=demo&v=${v}`, ["2.6.0", "2.1.3", "1.7.0"]],
   ["pulsepoint", (v) => `https://bh.contextweb.com/bh/rtset?pid=demo&v=${v}`, ["3.1.2", "2.5.0", "1.9.4"]],
   ["veeva-crossix", (v) => `https://pixel.crossix.com/collect?cid=demo&v=${v}`, ["1.8.0", "1.4.2", "1.1.0"]],
@@ -107,6 +111,36 @@ const PHARMA = [
 ];
 
 const VENDORS = [...MARKETING, ...ANALYTICS, ...PHARMA];
+
+// These hosts do not resolve or return 4xx for a demo id. Keep them in the
+// evidence table, but do not send the request again.
+const OFFLINE = new Set([
+  "accessibility-server-widget",
+  "addthis",
+  "adelphic-universal-pixel",
+  "adentifi-pixel",
+  "adition-cookie-matching",
+  "adsafe-protected",
+  "adsafe-skeleton",
+  "adsafe-verification-pixel",
+  "adscores",
+  "adxcel",
+  "affilired-tracking",
+  "airpr",
+  "altru-labs-widget",
+  "pinterest-conversion",
+  "segment",
+  "contentsquare",
+  "snowplow",
+  "posthog",
+  "adobe-launch",
+  "veeva-crossix",
+  "doceree",
+  "medscape",
+  "qualtrics",
+  "swoop",
+  "matomo",
+]);
 
 const recent = new Map();
 
@@ -188,6 +222,7 @@ function pharmaContext(pathname, regionId) {
 
 function withPayload(url, eventName, ctx) {
   const joiner = url.includes("?") ? "&" : "?";
+  const pageName = (ctx.page || "/").replace(/^\/+|\/+$/g, "") || "home";
   const query = new URLSearchParams({
     evt: eventName,
     brand: ctx.brand,
@@ -197,8 +232,16 @@ function withPayload(url, eventName, ctx) {
     cur: ctx.currency,
     locale: ctx.locale,
     page: ctx.page,
+    pageName,
+    mid: "12345678901234567890123456789012345678",
+    pev2: eventName || "page",
+    label: ctx.brand ? `${ctx.brand}_conv` : "northgate_conv",
   });
-  return `${url}${joiner}${query.toString()}`;
+  let next = `${url}${joiner}${query.toString()}`;
+  if (!/\/pagead\/conversion\/[^/?]+/.test(next) && /googleadservices|doubleclick/.test(next)) {
+    next = next.replace("/pagead/conversion/", "/pagead/conversion/AW-987654321/");
+  }
+  return next;
 }
 
 function tagKind(name) {
@@ -218,13 +261,17 @@ function marketingUrls(pathname, eventName, regionId = "us") {
 }
 
 export function firePageTags(pathname, regionId) {
+  if (!vendorConsentGranted(regionId)) {
+    console.info(`[consent] ${pathname} vendor tags held — no analytics or marketing consent yet`);
+    return;
+  }
   if (!once(`page:${regionId}:${pathname}`)) return;
   const index = pageIndex(pathname);
   const libs = LIB_SETS[index % LIB_SETS.length];
   const rows = [];
   for (const [name, url] of libs) {
     const version = versionInUrl(url);
-    scriptOnce(name, url);
+    if (!OFFLINE.has(name)) scriptOnce(name, url);
     pushLayer({ event: "library_tag", tag: name, version, url, page: pathname, region: regionId });
     rows.push({
       tag: name,
@@ -233,9 +280,9 @@ export function firePageTags(pathname, regionId) {
       versionCheck: "yes — release on the CDN URL",
     });
   }
-  const [primaryEvent, secondEvent] = pageEvents(pathname);
+  const [primaryEvent] = pageEvents(pathname);
   for (const [name, version, url, kind, event] of marketingUrls(pathname, primaryEvent, regionId)) {
-    pixel(url);
+    if (!OFFLINE.has(name)) pixel(url);
     pushLayer({ event, tag: name, version, kind, ...pharmaContext(pathname, regionId) });
     rows.push({
       tag: name,
@@ -243,29 +290,18 @@ export function firePageTags(pathname, regionId) {
       kind,
       event,
       market: regionId === "us" ? "US" : "IN",
-      versionCheck: "no published CVE for this hosted tag version",
-    });
-  }
-  for (const [name, version, url, kind, event] of marketingUrls(pathname, secondEvent, regionId)) {
-    if (kind !== "pharma") continue;
-    pixel(url);
-    pushLayer({ event, tag: name, version, kind, ...pharmaContext(pathname, regionId) });
-    rows.push({
-      tag: name,
-      version,
-      kind,
-      event,
-      market: regionId === "us" ? "US" : "IN",
-      versionCheck: "no published CVE for this hosted tag version",
+      versionCheck: name.startsWith("openx")
+        ? "CVE evidence: no published CVE for this hosted us-u.openx.net/w/ version"
+        : "no published CVE for this hosted tag version",
     });
   }
   logPageTags(pathname, rows);
 }
 
 export function fireHeartbeat(pathname, regionId, tick = 0) {
+  if (!vendorConsentGranted(regionId)) return;
   const rows = marketingUrls(pathname, "heartbeat", regionId);
-  const [name, version, url, kind] = rows[tick % rows.length];
-  pixel(url);
+  const [name, version, , kind] = rows[tick % rows.length];
   pushLayer({ event: "heartbeat", tag: name, version, kind, page: pathname, region: regionId });
   console.info(
     `[heartbeat 10s] ${pathname} | ${name} ${version} | ${kind} | version check: no published CVE for this hosted tag version`,
@@ -273,6 +309,7 @@ export function fireHeartbeat(pathname, regionId, tick = 0) {
 }
 
 export function fireCookieTags(pathname, regionId) {
+  if (!vendorConsentGranted(regionId)) return;
   if (!once(`cookie:${regionId}:${pathname}:${document.cookie}`)) return;
   const names = document.cookie
     .split("; ")
@@ -281,24 +318,36 @@ export function fireCookieTags(pathname, regionId) {
   for (const cookieName of names) {
     pushLayer({ event: "cookie", cookie: cookieName, page: pathname, region: regionId });
   }
-  const [, , url] = marketingUrls(pathname, "cookie", regionId)[1];
-  pixel(url);
+}
+
+function fireAnalyticsInteraction(pathname, regionId, eventName) {
+  if (!vendorConsentGranted(regionId)) return;
+  const version = ["8.21.0", "8.5.0", "7.2.1"][pageIndex(pathname) % 3];
+  const gaLib = ["2.9.4", "2.6.1", "2.2.0"][pageIndex(pathname) % 3];
+  const ctx = pharmaContext(pathname, regionId);
+  pixel(withPayload(`https://cdn.amplitude.com/libs/amplitude-${version}-min.gz.js`, eventName, ctx));
+  pixel(withPayload(`https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO123&en=${encodeURIComponent(eventName)}&lib=${gaLib}`, eventName, ctx));
+  pushLayer({ event: eventName, tag: "amplitude", version, kind: "analytics", ...ctx });
+  pushLayer({ event: eventName, tag: "ga4", version: gaLib, kind: "analytics", ...ctx });
 }
 
 export function fireClickTag(pathname, regionId, label) {
-  const [name, version, url] = marketingUrls(pathname, "click", regionId)[2];
-  pixel(url);
+  if (!vendorConsentGranted(regionId)) return;
+  fireAnalyticsInteraction(pathname, regionId, "click");
+  const [name, version] = marketingUrls(pathname, "click", regionId)[2];
   pushLayer({ event: "click", tag: name, version, label, page: pathname, region: regionId });
 }
 
 export function fireInputTag(pathname, regionId, field) {
-  const [name, version, url] = marketingUrls(pathname, "form_input", regionId)[3];
-  pixel(url);
+  if (!vendorConsentGranted(regionId)) return;
+  fireAnalyticsInteraction(pathname, regionId, "form_input");
+  const [name, version] = marketingUrls(pathname, "form_input", regionId)[3];
   pushLayer({ event: "form_input", tag: name, version, field, page: pathname, region: regionId });
 }
 
 export function fireScrollTag(pathname, regionId, depth) {
-  const [name, version, url] = marketingUrls(pathname, "scroll", regionId)[4];
-  pixel(`${url}&depth=${depth}`);
+  if (!vendorConsentGranted(regionId)) return;
+  fireAnalyticsInteraction(pathname, regionId, "scroll");
+  const [name, version] = marketingUrls(pathname, "scroll", regionId)[4];
   pushLayer({ event: "scroll", tag: name, version, depth, page: pathname, region: regionId });
 }

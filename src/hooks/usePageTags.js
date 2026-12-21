@@ -8,6 +8,7 @@ import {
   firePageTags,
   fireScrollTag,
 } from "../tags/fireTags.js";
+import { vendorConsentGranted } from "../utils/cookies.js";
 
 const SCROLL_MARKS = [25, 50, 75, 100];
 
@@ -15,8 +16,13 @@ export function usePageTags(regionId) {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    firePageTags(pathname, regionId);
-    fireCookieTags(pathname, regionId);
+    const fireIfAllowed = () => {
+      if (!vendorConsentGranted(regionId)) return;
+      firePageTags(pathname, regionId);
+      fireCookieTags(pathname, regionId);
+    };
+    fireIfAllowed();
+    window.addEventListener("ais-consent", fireIfAllowed);
 
     const seen = new Set();
     const onScroll = () => {
@@ -53,6 +59,7 @@ export function usePageTags(regionId) {
     onScroll();
 
     return () => {
+      window.removeEventListener("ais-consent", fireIfAllowed);
       window.removeEventListener("scroll", onScroll);
       document.removeEventListener("click", onClick);
       document.removeEventListener("change", onInput);

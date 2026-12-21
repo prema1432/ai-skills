@@ -21,6 +21,18 @@ export function deleteCookie(name) {
   document.cookie = `${encodeURIComponent(name)}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax`;
 }
 
+const CONSENT_KEYS = {
+  us: "us_ng_cookie_consent",
+  india: "in_bl_dpdp_consent",
+};
+
+export function vendorConsentGranted(regionId) {
+  if (regionId === "global") return vendorConsentGranted("us") || vendorConsentGranted("india");
+  const saved = readRegionConsent(CONSENT_KEYS[regionId]);
+  if (!saved?.choices) return false;
+  return Boolean(saved.choices.analytics || saved.choices.outreach || saved.choices.marketing);
+}
+
 export function readRegionConsent(consentKey) {
   const raw = getCookie(consentKey);
   if (!raw) return null;
