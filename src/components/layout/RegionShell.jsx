@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, MotionConfig } from "framer-motion";
 import { usePageMetricsLogger } from "../../hooks/usePageMetricsLogger.js";
+import { usePageTags } from "../../hooks/usePageTags.js";
+import { regionSlug } from "../../regions.js";
 import { RegionCookieBanner } from "../common/RegionCookieBanner.jsx";
 import { CountryNav } from "../navigation/CountryNav.jsx";
 
@@ -21,6 +23,7 @@ export function RegionShell({ region, navItems, logoIcon, footerNote, cookieConf
     currency: region.currency,
     pageCount: region.pages.length,
   });
+  usePageTags(region.id);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -75,12 +78,17 @@ export function RegionShell({ region, navItems, logoIcon, footerNote, cookieConf
                 <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-white/90">Global &amp; Privacy</h3>
                 <ul className="mt-4 space-y-2 text-sm">
                   <li>
+                    <Link to={regionHref(region.id, "/metrics")} className="transition hover:text-white">
+                      Tag metrics
+                    </Link>
+                  </li>
+                  <li>
                     <Link to="/global" className="transition hover:text-white">
                       Country Hub
                     </Link>
                   </li>
                   <li>
-                    <a href={`/${region.id}/sitemap.xml`} className="transition hover:text-white">
+                    <a href={`/${regionSlug(region.id)}/sitemap.xml`} className="transition hover:text-white">
                       Region Sitemap
                     </a>
                   </li>

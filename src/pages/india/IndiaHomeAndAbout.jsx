@@ -52,13 +52,13 @@ export function IndiaHomePage() {
             </motion.p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                to="/india/catalogue"
+                to="/en-in/catalogue"
                 className="inline-flex items-center gap-2 rounded-2xl bg-emerald-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-emerald-600/25 transition hover:bg-emerald-700"
               >
                 Explore Product Catalogue <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                to="/india/distributors"
+                to="/en-in/distributors"
                 className="inline-flex items-center gap-2 rounded-2xl border border-sky-200 bg-white px-6 py-3.5 text-sm font-semibold text-sky-800 transition hover:bg-sky-50"
               >
                 Become a Distributor
@@ -120,7 +120,7 @@ export function IndiaHomePage() {
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sky-700">INR Formulations</p>
               <h2 className="font-display mt-2 text-3xl font-bold text-slate-900">Featured Product Catalogue</h2>
             </div>
-            <Link to="/india/catalogue" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:text-emerald-900">
+            <Link to="/en-in/catalogue" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:text-emerald-900">
               Full Product Catalogue <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -137,7 +137,7 @@ export function IndiaHomePage() {
                   <h3 className="font-display mt-3 text-xl font-bold text-slate-900">{prod.name}</h3>
                   <p className="mt-1 font-mono text-xs text-slate-500">{prod.salt}</p>
                   <Link
-                    to={`/india/products/${prod.id}`}
+                    to={`/en-in/products/${prod.id}`}
                     className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-900"
                   >
                     Inspect Batch &amp; API Specs <ArrowRight className="h-3.5 w-3.5" />
@@ -186,7 +186,7 @@ export function IndiaHomePage() {
                 </div>
               ))}
               <div className="pt-2">
-                <Link to="/india/research" className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-300 hover:text-white">
+                <Link to="/en-in/research" className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-300 hover:text-white">
                   Explore R&amp;D &amp; {INDIA_FACILITIES.length} Manufacturing Plants <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

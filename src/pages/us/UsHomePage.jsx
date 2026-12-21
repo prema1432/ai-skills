@@ -52,14 +52,14 @@ export function UsHomePage() {
             </motion.p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                to="/us/appointments"
+                to="/en-us/appointments"
                 className="inline-flex items-center gap-2 rounded-2xl bg-sky-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-sky-600/25 transition hover:bg-sky-700"
               >
                 <CalendarCheck2 className="h-4 w-4" />
                 Book Appointment
               </Link>
               <Link
-                to="/us/doctors"
+                to="/en-us/doctors"
                 className="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 transition hover:border-sky-300 hover:bg-sky-50"
               >
                 Find a Physician <ArrowRight className="h-4 w-4" />
@@ -120,7 +120,7 @@ export function UsHomePage() {
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700">Clinical Centers</p>
               <h2 className="font-display mt-2 text-3xl font-bold text-slate-900">Medical Departments</h2>
             </div>
-            <Link to="/us/departments" className="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-700 hover:text-sky-900">
+            <Link to="/en-us/departments" className="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-700 hover:text-sky-900">
               All 6 Departments <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -149,7 +149,7 @@ export function UsHomePage() {
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-300">Medical Staff</p>
               <h2 className="font-display mt-2 text-3xl font-bold">Meet Our Specialists</h2>
             </div>
-            <Link to="/us/doctors" className="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-300 hover:text-white">
+            <Link to="/en-us/doctors" className="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-300 hover:text-white">
               Browse Doctors Directory <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -163,7 +163,7 @@ export function UsHomePage() {
                   <h3 className="font-display mt-1 text-lg font-bold text-white">{doc.name}</h3>
                   <p className="mt-1 text-xs text-sky-200/80">{doc.campus} · {doc.nextAvailable}</p>
                   <Link
-                    to={`/us/doctors/${doc.id}`}
+                    to={`/en-us/doctors/${doc.id}`}
                     className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-sky-300 hover:text-white"
                   >
                     <Stethoscope className="h-3.5 w-3.5" /> View Profile
@@ -179,7 +179,7 @@ export function UsHomePage() {
               <p className="mt-1 text-sm text-sky-100/80">Register your demographics and insurance online before arrival.</p>
             </div>
             <Link
-              to="/us/register"
+              to="/en-us/register"
               className="rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-sky-950 transition hover:bg-sky-50"
             >
               Patient Registration

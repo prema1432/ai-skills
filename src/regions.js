@@ -14,8 +14,19 @@ const TZ_REGION = {
   "Pacific/Honolulu": "us",
 };
 
+export function regionSlug(id) {
+  const region = REGIONS.find((item) => item.id === id);
+  return region ? region.locale.toLowerCase() : id;
+}
+
 export function regionById(id) {
-  return REGIONS.find((region) => region.id === id);
+  const key = (id || "").toLowerCase();
+  return REGIONS.find(
+    (region) =>
+      region.id === key ||
+      region.locale.toLowerCase() === key ||
+      region.code === key,
+  );
 }
 
 // Saved choice wins, then the browser timezone, then the locale, then us.
@@ -41,11 +52,12 @@ export function rememberRegion(id) {
   }
 }
 
-// "/india/catalogue/" -> "/catalogue"; "/india" -> "/"
+// "/en-in/catalogue/" -> "/catalogue"; "/en-in" -> "/"
 export function regionTail(pathname) {
   return pathname.replace(/^\/[^/]*/, "").replace(/\/+$/, "") || "/";
 }
 
 export function regionHref(id, path) {
-  return path === "/" ? `/${id}/` : `/${id}${path}`;
+  const slug = regionSlug(id);
+  return path === "/" ? `/${slug}/` : `/${slug}${path}`;
 }

@@ -47,10 +47,12 @@ export function usePageMetricsLogger({ regionId, currency, pageCount = 0 }) {
         .slice(0, 12)
         .map(([tag, count]) => ({ tag, count }));
 
+      const evidence = window.__aisTagEvidence?.page === pathname ? window.__aisTagEvidence.versions : {};
       console.groupCollapsed(
-        `[Page Metrics] ${regionId.toUpperCase()} ${pathname} — ${totalTags} DOM tags | ${metrics.uniqueTagTypes} tag types | ${activeCookies.length} cookies`,
+        `[Page Metrics] ${regionId.toUpperCase()} ${pathname} — ${totalTags} DOM tags | ${Object.keys(evidence).length} fired tag versions | ${activeCookies.length} cookies`,
       );
       console.info("Summary:", metrics);
+      console.info("Fired tag versions:", evidence);
       console.table(topTags);
       console.groupEnd();
     }, 150);

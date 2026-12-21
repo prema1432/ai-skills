@@ -103,7 +103,7 @@ export function UsDepartmentsPage() {
                 </div>
                 <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4">
                   <span className="font-mono text-sm font-bold text-slate-900">{formatUSD(dept.consultFeeUsd)}</span>
-                  <Link to="/us/appointments" className="inline-flex items-center gap-1 text-xs font-semibold text-sky-700 hover:text-sky-900">
+                  <Link to="/en-us/appointments" className="inline-flex items-center gap-1 text-xs font-semibold text-sky-700 hover:text-sky-900">
                     Book Dept <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
@@ -145,7 +145,7 @@ export function UsServicesPage() {
                   <h2 className="font-display mt-3 text-2xl font-bold text-slate-900">{svc.title}</h2>
                   <p className="mt-2 text-sm leading-relaxed text-slate-600">{svc.description}</p>
                   <Link
-                    to="/us/appointments"
+                    to="/en-us/appointments"
                     className="mt-5 inline-flex items-center gap-1.5 rounded-xl bg-sky-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-sky-700"
                   >
                     Schedule Service <ArrowRight className="h-3.5 w-3.5" />

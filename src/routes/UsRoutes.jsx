@@ -6,18 +6,20 @@ import { UsAboutPage, UsDepartmentsPage, UsServicesPage } from "../pages/us/UsAb
 import { UsDoctorProfilePage, UsDoctorsPage } from "../pages/us/UsDoctorsPages.jsx";
 import { UsAppointmentsPage, UsContactPage, UsRegisterPage } from "../pages/us/UsFormsPages.jsx";
 import { UsHomePage } from "../pages/us/UsHomePage.jsx";
-import { regionById } from "../regions.js";
+import { TagEvidencePage } from "../pages/TagEvidencePage.jsx";
+import { regionById, regionHref } from "../regions.js";
 
 const US_NAV = [
-  { to: "/us/", label: "Home", end: true },
-  { to: "/us/about", label: "About" },
-  { to: "/us/departments", label: "Departments" },
-  { to: "/us/doctors", label: "Doctors" },
-  { to: "/us/doctor-profiles", label: "Profiles" },
-  { to: "/us/services", label: "Services" },
-  { to: "/us/appointments", label: "Appointments" },
-  { to: "/us/register", label: "Register" },
-  { to: "/us/contact", label: "Contact" },
+  { to: regionHref("us", "/"), label: "Home", end: true },
+  { to: regionHref("us", "/about"), label: "About" },
+  { to: regionHref("us", "/departments"), label: "Departments" },
+  { to: regionHref("us", "/doctors"), label: "Doctors" },
+  { to: regionHref("us", "/doctor-profiles"), label: "Profiles" },
+  { to: regionHref("us", "/services"), label: "Services" },
+  { to: regionHref("us", "/appointments"), label: "Appointments" },
+  { to: regionHref("us", "/register"), label: "Register" },
+  { to: regionHref("us", "/contact"), label: "Contact" },
+  { to: regionHref("us", "/metrics"), label: "Tag metrics" },
 ];
 
 export function UsRoutes() {
@@ -48,7 +50,8 @@ export function UsRoutes() {
         <Route path="appointments" element={<UsAppointmentsPage />} />
         <Route path="register" element={<UsRegisterPage />} />
         <Route path="contact" element={<UsContactPage />} />
-        <Route path="*" element={<Navigate to="/us/" replace />} />
+        <Route path="metrics" element={<TagEvidencePage region={region} />} />
+        <Route path="*" element={<Navigate to={regionHref("us", "/")} replace />} />
       </Routes>
     </RegionShell>
   );

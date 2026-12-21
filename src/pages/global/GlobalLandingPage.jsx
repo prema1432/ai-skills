@@ -10,6 +10,7 @@ import {
 import { SafeImage } from "../../components/common/SafeImage.jsx";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle.js";
 import { usePageMetricsLogger } from "../../hooks/usePageMetricsLogger.js";
+import { usePageTags } from "../../hooks/usePageTags.js";
 import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
 import { deployedAtLabel, getDeployedAtIso } from "../../utils/formatters.js";
 
@@ -33,6 +34,7 @@ const COUNTRY_SHOWCASE = {
 export function GlobalLandingPage() {
   useDocumentTitle("Global Country Selection", "Select one of two independent country-specific industry websites.", "global", "Global Multi-Industry Platform");
   usePageMetricsLogger({ regionId: "global", currency: "ALL", pageCount: REGIONS.length });
+  usePageTags("global");
   const navigate = useNavigate();
   const deployedIso = getDeployedAtIso();
 
@@ -152,7 +154,7 @@ export function GlobalLandingPage() {
 
                   <div className="px-5 pb-5">
                     <Link
-                      to={`/${region.id}/`}
+                      to={regionHref(region.id, "/")}
                       onClick={() => rememberRegion(region.id)}
                       className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-3 text-sm font-semibold transition ${meta.btnCls}`}
                     >

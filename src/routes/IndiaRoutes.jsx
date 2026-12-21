@@ -11,18 +11,20 @@ import {
   IndiaQualityPage,
   IndiaResearchPage,
 } from "../pages/india/IndiaScienceAndPartnerPages.jsx";
-import { regionById } from "../regions.js";
+import { TagEvidencePage } from "../pages/TagEvidencePage.jsx";
+import { regionById, regionHref } from "../regions.js";
 
 const INDIA_NAV = [
-  { to: "/india/", label: "Home", end: true },
-  { to: "/india/about", label: "About" },
-  { to: "/india/catalogue", label: "Catalogue" },
-  { to: "/india/product-details", label: "Product Details" },
-  { to: "/india/research", label: "R&D" },
-  { to: "/india/manufacturing", label: "Manufacturing" },
-  { to: "/india/quality", label: "Quality" },
-  { to: "/india/distributors", label: "Distributors" },
-  { to: "/india/contact", label: "Contact" },
+  { to: regionHref("india", "/"), label: "Home", end: true },
+  { to: regionHref("india", "/about"), label: "About" },
+  { to: regionHref("india", "/catalogue"), label: "Catalogue" },
+  { to: regionHref("india", "/product-details"), label: "Product Details" },
+  { to: regionHref("india", "/research"), label: "R&D" },
+  { to: regionHref("india", "/manufacturing"), label: "Manufacturing" },
+  { to: regionHref("india", "/quality"), label: "Quality" },
+  { to: regionHref("india", "/distributors"), label: "Distributors" },
+  { to: regionHref("india", "/contact"), label: "Contact" },
+  { to: regionHref("india", "/metrics"), label: "Tag metrics" },
 ];
 
 export function IndiaRoutes() {
@@ -54,7 +56,8 @@ export function IndiaRoutes() {
         <Route path="quality" element={<IndiaQualityPage />} />
         <Route path="distributors" element={<IndiaDistributorsPage />} />
         <Route path="contact" element={<IndiaContactPage />} />
-        <Route path="*" element={<Navigate to="/india/" replace />} />
+        <Route path="metrics" element={<TagEvidencePage region={region} />} />
+        <Route path="*" element={<Navigate to={regionHref("india", "/")} replace />} />
       </Routes>
     </RegionShell>
   );

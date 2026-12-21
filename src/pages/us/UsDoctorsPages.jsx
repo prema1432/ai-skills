@@ -79,7 +79,7 @@ export function UsDoctorsPage() {
                 </div>
                 <div className="border-t border-slate-100 p-4">
                   <Link
-                    to={`/us/doctors/${doc.id}`}
+                    to={`/en-us/doctors/${doc.id}`}
                     className="block w-full rounded-xl bg-sky-600 py-2.5 text-center text-xs font-semibold text-white transition hover:bg-sky-700"
                   >
                     View Full Profile
@@ -103,7 +103,7 @@ export function UsDoctorProfilePage() {
     <PageTransition>
       <section className="py-14 lg:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <Link to="/us/doctors" className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 hover:text-sky-900">
+          <Link to="/en-us/doctors" className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-700 hover:text-sky-900">
             <ArrowLeft className="h-4 w-4" /> Back to Doctors Directory
           </Link>
 
@@ -144,7 +144,7 @@ export function UsDoctorProfilePage() {
                   <p className="font-mono text-xl font-bold text-slate-900">{formatUSD(doctor.consultFeeUsd)}</p>
                 </div>
                 <Link
-                  to="/us/appointments"
+                  to="/en-us/appointments"
                   className="inline-flex items-center gap-2 rounded-2xl bg-sky-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-sky-700"
                 >
                   <CalendarCheck2 className="h-4 w-4" /> Book Appointment

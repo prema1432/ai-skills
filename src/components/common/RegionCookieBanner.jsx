@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Cookie, Settings2, ShieldCheck, X } from "lucide-react";
+import { fireCookieTags } from "../../tags/fireTags.js";
 import { applyRegionCookies, readRegionConsent, setCookie } from "../../utils/cookies.js";
 import { useToast } from "./ToastContext.jsx";
 
@@ -58,6 +59,7 @@ export function RegionCookieBanner({ config, forceOpen, onCloseForceOpen }) {
     const allTrue = {};
     for (const item of config.cookies) allTrue[item.id] = true;
     applyRegionCookies(config, allTrue);
+    fireCookieTags(window.location.pathname, config.regionId);
     setChoices(allTrue);
     closeAll();
     notify(`${config.regionId.toUpperCase()} cookies saved (${config.cookies.length} active)`);
@@ -67,6 +69,7 @@ export function RegionCookieBanner({ config, forceOpen, onCloseForceOpen }) {
     const essentialMap = {};
     for (const item of config.cookies) essentialMap[item.id] = Boolean(item.required);
     applyRegionCookies(config, essentialMap);
+    fireCookieTags(window.location.pathname, config.regionId);
     setChoices(essentialMap);
     closeAll();
     notify(`Saved essential-only cookies for ${config.regionId.toUpperCase()}`, "info");
@@ -74,6 +77,7 @@ export function RegionCookieBanner({ config, forceOpen, onCloseForceOpen }) {
 
   function handleSaveCustom() {
     const saved = applyRegionCookies(config, choices);
+    fireCookieTags(window.location.pathname, config.regionId);
     setChoices(saved);
     closeAll();
     const activeCount = Object.values(saved).filter(Boolean).length;

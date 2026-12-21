@@ -26,6 +26,7 @@ export const REGIONS = [
       page("appointments", "Appointment Booking", "Book specialist consultations and diagnostic slots online."),
       page("register", "Patient Registration", "Onboard new patient demographics and insurance coverage."),
       page("contact", "Contact Hospital", "Reach admitting, emergency triage, and campus desks."),
+      page("metrics", "Tag Metric Evidence", "Versions of every tag fired on this US page."),
     ],
   },
   {
@@ -47,6 +48,7 @@ export const REGIONS = [
       page("quality", "Quality Assurance", "NABL potency testing, stability chambers, and CDSCO compliance."),
       page("distributors", "Distributors", "Regional C&F hubs, cold-chain stockists, and distributor registration."),
       page("contact", "Contact Us", "Product enquiries, business partnerships, and corporate offices."),
+      page("metrics", "Tag Metric Evidence", "Versions of every tag fired on this India page."),
     ],
   },
 ];

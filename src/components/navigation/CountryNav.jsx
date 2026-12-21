@@ -75,7 +75,7 @@ export function CountryNav({ region, navItems, logoIcon }) {
 
       {/* Country Navigation Bar */}
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        <Link to={`/${region.id}/`} className="flex items-center gap-2.5 shrink-0">
+        <Link to={regionHref(region.id, "/")} className="flex items-center gap-2.5 shrink-0">
           {logoIcon}
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg font-bold tracking-tight">
