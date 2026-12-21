@@ -75,16 +75,11 @@ export function RegionShell({ region, navItems, logoIcon, footerNote, cookieConf
               </div>
 
               <div className="md:col-span-2">
-                <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-white/90">Global &amp; Privacy</h3>
+                <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-white/90">Privacy</h3>
                 <ul className="mt-4 space-y-2 text-sm">
                   <li>
                     <Link to={regionHref(region.id, "/metrics")} className="transition hover:text-white">
                       Tag metrics
-                    </Link>
-                  </li>
-                  <li>
-                    <Link to="/global" className="transition hover:text-white">
-                      Country Hub
                     </Link>
                   </li>
                   <li>

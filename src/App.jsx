@@ -1,31 +1,29 @@
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { ToastProvider } from "./components/common/ToastContext.jsx";
-import { GlobalLandingPage } from "./pages/global/GlobalLandingPage.jsx";
-import { detectRegion, regionHref } from "./regions.js";
-import { IndiaRoutes } from "./routes/IndiaRoutes.jsx";
+import { regionHref } from "./regions.js";
 import { UsRoutes } from "./routes/UsRoutes.jsx";
 
-function RootRedirect() {
-  return <Navigate to={regionHref(detectRegion(), "/")} replace />;
+function ToUs() {
+  return <Navigate to={regionHref("us", "/")} replace />;
 }
 
-function LegacyRegionRedirect({ from, to }) {
+function LegacyUsRedirect() {
   const { pathname } = useLocation();
-  const tail = pathname.replace(new RegExp(`^/${from}`), "") || "/";
-  return <Navigate to={regionHref(to, tail === "/" ? "/" : tail)} replace />;
+  const tail = pathname.replace(/^\/(us|india|en-in|global)/, "") || "/";
+  return <Navigate to={regionHref("us", tail === "/" ? "/" : tail)} replace />;
 }
 
 export default function App() {
   return (
     <ToastProvider>
       <Routes>
-        <Route path="/" element={<RootRedirect />} />
-        <Route path="/global" element={<GlobalLandingPage />} />
+        <Route path="/" element={<ToUs />} />
         <Route path="/en-us/*" element={<UsRoutes />} />
-        <Route path="/en-in/*" element={<IndiaRoutes />} />
-        <Route path="/us/*" element={<LegacyRegionRedirect from="us" to="us" />} />
-        <Route path="/india/*" element={<LegacyRegionRedirect from="india" to="india" />} />
-        <Route path="*" element={<RootRedirect />} />
+        <Route path="/us/*" element={<LegacyUsRedirect />} />
+        <Route path="/en-in/*" element={<LegacyUsRedirect />} />
+        <Route path="/india/*" element={<LegacyUsRedirect />} />
+        <Route path="/global" element={<ToUs />} />
+        <Route path="*" element={<ToUs />} />
       </Routes>
     </ToastProvider>
   );

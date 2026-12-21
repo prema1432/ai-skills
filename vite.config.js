@@ -15,7 +15,6 @@ function seoDev() {
         let region
         if (pathname === '/robots.txt') kind = 'robots'
         else if (pathname === '/sitemap.xml') kind = 'index'
-        else if (pathname === '/global-sitemap.xml') kind = 'global'
         else {
           const match = pathname.match(/^\/([^/]+)\/sitemap\.xml$/)
           if (!match) return next()

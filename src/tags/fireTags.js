@@ -27,8 +27,8 @@ const LIB_SETS = [
 ];
 
 const MARKETING = [
-  ["openx", (v) => `https://us-u.openx.net/w/${v}/pd?plm=6&ph=northgate`, ["1.0", "1.2", "2.0"]],
-  ["openx-sync", (v) => `https://us-u.openx.net/w/${v}/acj?auid=northgate`, ["1.0", "1.2", "2.0"]],
+  ["openx", (v) => `https://us-u.openx.net/w/1.0/pd?plm=6&ph=northgate&v=${v}`, ["1.0", "1.2", "2.8.10"]],
+  ["openx-sync", (v) => `https://us-u.openx.net/w/1.0/rc?ts=1&v=${v}`, ["1.0", "1.2", "2.8.10"]],
   ["facebook-pixel", (v) => `https://www.facebook.com/tr?id=100000000000001&ev=PageView&noscript=1&v=${v}`, ["2.9.33", "2.8.0", "2.7.12"]],
   ["google-ads", (v) => `https://www.googleadservices.com/pagead/conversion/AW-987654321/?label=northgate_${v}&guid=ON&script=0&v=${v}`, ["1.48.0", "1.42.3", "1.35.2"]],
   ["bing-ads", (v) => `https://bat.bing.com/action/0?ti=1&Ver=${v}&evt=pageLoad`, ["2.0.8", "1.8.1", "1.5.4"]],
@@ -73,7 +73,7 @@ const MARKETING = [
 
 const ANALYTICS = [
   ["ga4", (v) => `https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO123&en=page_view&seg=1&lib=${v}`, ["2.9.4", "2.6.1", "2.2.0"]],
-  ["gtm", (v) => `https://www.googletagmanager.com/gtm.js?id=GTM-DEMO01&l=dataLayer&v=${v}`, ["4.8.0", "3.9.2", "2.5.1"]],
+  ["gtm", (v) => `https://www.googletagmanager.com/gtag/js?id=G-NORTHGATE1&l=dataLayer&v=${v}`, ["4.8.0", "3.9.2", "2.5.1"]],
   ["adobe-analytics", (v) => `https://korutest.sc.omtrdc.net/b/ss/korutest/1/JS-${v}/s000000000?AQB=1&ndh=1&pe=lnk_o&pev2=page&pageName=home&mid=12345678901234567890123456789012345678`, ["2.22.4", "2.17.0", "1.8.1"]],
   ["hotjar", (v) => `https://static.hotjar.com/c/hotjar-${v}.js?sv=${v}`, ["6.1.0", "5.4.2", "4.9.1"]],
   ["microsoft-clarity", (v) => `https://www.clarity.ms/tag/demo?v=${v}`, ["0.8.5", "0.7.2", "0.6.1"]],
@@ -215,7 +215,7 @@ function pharmaContext(pathname, regionId) {
     audience: us ? "patient" : "hcp",
     currency: us ? "USD" : "INR",
     ta: us ? "cardiology" : "endocrinology",
-    locale: us ? "en-us" : "en-in",
+    locale: "en-us",
     page: pathname,
   };
 }
@@ -260,16 +260,31 @@ function marketingUrls(pathname, eventName, regionId = "us") {
   });
 }
 
+export function pageTagVersions(pathname, regionId = "us") {
+  const index = pageIndex(pathname);
+  const libs = LIB_SETS[index % LIB_SETS.length].map(([name, url]) => ({
+    tag: name,
+    version: versionInUrl(url),
+    kind: "library",
+  }));
+  const [primaryEvent] = pageEvents(pathname);
+  const vendors = marketingUrls(pathname, primaryEvent, regionId).map(([name, version, , kind]) => ({
+    tag: name,
+    version,
+    kind,
+  }));
+  return [...libs, ...vendors];
+}
+
 export function firePageTags(pathname, regionId) {
-  if (!vendorConsentGranted(regionId)) {
-    console.info(`[consent] ${pathname} vendor tags held — no analytics or marketing consent yet`);
-    return;
-  }
-  if (!once(`page:${regionId}:${pathname}`)) return;
+  const first = once(`page:${regionId}:${pathname}`);
+  const allowVendors = vendorConsentGranted(regionId);
+  if (!first && !allowVendors) return;
+  if (!first && allowVendors && !once(`vendors:${regionId}:${pathname}`)) return;
   const index = pageIndex(pathname);
   const libs = LIB_SETS[index % LIB_SETS.length];
   const rows = [];
-  for (const [name, url] of libs) {
+  for (const [name, url] of first ? libs : []) {
     const version = versionInUrl(url);
     if (!OFFLINE.has(name)) scriptOnce(name, url);
     pushLayer({ event: "library_tag", tag: name, version, url, page: pathname, region: regionId });
@@ -281,7 +296,11 @@ export function firePageTags(pathname, regionId) {
     });
   }
   const [primaryEvent] = pageEvents(pathname);
+  const vendorsOnly = !first;
   for (const [name, version, url, kind, event] of marketingUrls(pathname, primaryEvent, regionId)) {
+    const marketing = kind === "vendor" || kind === "pharma";
+    if (vendorsOnly && !marketing) continue;
+    if (marketing && !allowVendors) continue;
     if (!OFFLINE.has(name)) pixel(url);
     pushLayer({ event, tag: name, version, kind, ...pharmaContext(pathname, regionId) });
     rows.push({
@@ -299,7 +318,6 @@ export function firePageTags(pathname, regionId) {
 }
 
 export function fireHeartbeat(pathname, regionId, tick = 0) {
-  if (!vendorConsentGranted(regionId)) return;
   const rows = marketingUrls(pathname, "heartbeat", regionId);
   const [name, version, , kind] = rows[tick % rows.length];
   pushLayer({ event: "heartbeat", tag: name, version, kind, page: pathname, region: regionId });
@@ -309,7 +327,6 @@ export function fireHeartbeat(pathname, regionId, tick = 0) {
 }
 
 export function fireCookieTags(pathname, regionId) {
-  if (!vendorConsentGranted(regionId)) return;
   if (!once(`cookie:${regionId}:${pathname}:${document.cookie}`)) return;
   const names = document.cookie
     .split("; ")
@@ -321,32 +338,34 @@ export function fireCookieTags(pathname, regionId) {
 }
 
 function fireAnalyticsInteraction(pathname, regionId, eventName) {
-  if (!vendorConsentGranted(regionId)) return;
-  const version = ["8.21.0", "8.5.0", "7.2.1"][pageIndex(pathname) % 3];
+  const version = ["2.22.4", "2.17.0", "1.8.1"][pageIndex(pathname) % 3];
   const gaLib = ["2.9.4", "2.6.1", "2.2.0"][pageIndex(pathname) % 3];
+  const amp = ["8.21.0", "8.5.0", "7.2.1"][pageIndex(pathname) % 3];
   const ctx = pharmaContext(pathname, regionId);
-  pixel(withPayload(`https://cdn.amplitude.com/libs/amplitude-${version}-min.gz.js`, eventName, ctx));
+  const pageName = (ctx.page || "/").replace(/^\/+|\/+$/g, "") || "home";
+  pixel(withPayload(`https://cdn.amplitude.com/libs/amplitude-${amp}-min.gz.js`, eventName, ctx));
   pixel(withPayload(`https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO123&en=${encodeURIComponent(eventName)}&lib=${gaLib}`, eventName, ctx));
-  pushLayer({ event: eventName, tag: "amplitude", version, kind: "analytics", ...ctx });
+  pixel(
+    `https://korutest.sc.omtrdc.net/b/ss/korutest/1/JS-${version}/s000000000?AQB=1&ndh=1&pe=lnk_o&pev2=${encodeURIComponent(eventName)}&pageName=${encodeURIComponent(pageName)}&mid=12345678901234567890123456789012345678`,
+  );
+  pushLayer({ event: eventName, tag: "adobe-analytics", version, kind: "analytics", ...ctx });
+  pushLayer({ event: eventName, tag: "amplitude", version: amp, kind: "analytics", ...ctx });
   pushLayer({ event: eventName, tag: "ga4", version: gaLib, kind: "analytics", ...ctx });
 }
 
 export function fireClickTag(pathname, regionId, label) {
-  if (!vendorConsentGranted(regionId)) return;
   fireAnalyticsInteraction(pathname, regionId, "click");
   const [name, version] = marketingUrls(pathname, "click", regionId)[2];
   pushLayer({ event: "click", tag: name, version, label, page: pathname, region: regionId });
 }
 
 export function fireInputTag(pathname, regionId, field) {
-  if (!vendorConsentGranted(regionId)) return;
   fireAnalyticsInteraction(pathname, regionId, "form_input");
   const [name, version] = marketingUrls(pathname, "form_input", regionId)[3];
   pushLayer({ event: "form_input", tag: name, version, field, page: pathname, region: regionId });
 }
 
 export function fireScrollTag(pathname, regionId, depth) {
-  if (!vendorConsentGranted(regionId)) return;
   fireAnalyticsInteraction(pathname, regionId, "scroll");
   const [name, version] = marketingUrls(pathname, "scroll", regionId)[4];
   pushLayer({ event: "scroll", tag: name, version, depth, page: pathname, region: regionId });

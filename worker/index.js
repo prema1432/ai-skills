@@ -8,7 +8,6 @@ export default {
 
     if (url.pathname === "/robots.txt") kind = "robots";
     else if (url.pathname === "/sitemap.xml") kind = "index";
-    else if (url.pathname === "/global-sitemap.xml") kind = "global";
     else {
       const match = url.pathname.match(/^\/([^/]+)\/sitemap\.xml$/);
       if (match) {

@@ -8,7 +8,6 @@ import {
   firePageTags,
   fireScrollTag,
 } from "../tags/fireTags.js";
-import { vendorConsentGranted } from "../utils/cookies.js";
 
 const SCROLL_MARKS = [25, 50, 75, 100];
 
@@ -16,13 +15,13 @@ export function usePageTags(regionId) {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const fireIfAllowed = () => {
-      if (!vendorConsentGranted(regionId)) return;
+    firePageTags(pathname, regionId);
+    fireCookieTags(pathname, regionId);
+    const onConsent = () => {
       firePageTags(pathname, regionId);
       fireCookieTags(pathname, regionId);
     };
-    fireIfAllowed();
-    window.addEventListener("ais-consent", fireIfAllowed);
+    window.addEventListener("ais-consent", onConsent);
 
     const seen = new Set();
     const onScroll = () => {
@@ -36,9 +35,8 @@ export function usePageTags(regionId) {
       }
     };
     const onClick = (event) => {
-      const el = event.target.closest("a, button");
-      if (!el) return;
-      const label = (el.getAttribute("aria-label") || el.textContent || el.tagName).trim().slice(0, 80);
+      const el = event.target.closest("a, button, input, select, textarea, label") || event.target;
+      const label = (el.getAttribute?.("aria-label") || el.textContent || el.tagName || "click").trim().slice(0, 80);
       fireClickTag(pathname, regionId, label);
     };
     const onInput = (event) => {
@@ -48,8 +46,15 @@ export function usePageTags(regionId) {
     };
 
     window.addEventListener("scroll", onScroll, { passive: true });
-    document.addEventListener("click", onClick);
-    document.addEventListener("change", onInput);
+    const onPointer = (event) => {
+      const el = event.target.closest?.("a, button, input, select, textarea, label") || event.target;
+      const label = (el.getAttribute?.("aria-label") || el.textContent || "pointer").trim().slice(0, 80);
+      fireClickTag(pathname, regionId, label);
+    };
+    document.addEventListener("click", onClick, true);
+    document.addEventListener("pointerdown", onPointer, true);
+    document.addEventListener("focusin", onPointer, true);
+    document.addEventListener("change", onInput, true);
     let tick = 0;
     fireHeartbeat(pathname, regionId, tick);
     const beat = setInterval(() => {
@@ -59,10 +64,12 @@ export function usePageTags(regionId) {
     onScroll();
 
     return () => {
-      window.removeEventListener("ais-consent", fireIfAllowed);
+      window.removeEventListener("ais-consent", onConsent);
       window.removeEventListener("scroll", onScroll);
-      document.removeEventListener("click", onClick);
-      document.removeEventListener("change", onInput);
+      document.removeEventListener("click", onClick, true);
+      document.removeEventListener("pointerdown", onPointer, true);
+      document.removeEventListener("focusin", onPointer, true);
+      document.removeEventListener("change", onInput, true);
       clearInterval(beat);
     };
   }, [pathname, regionId]);

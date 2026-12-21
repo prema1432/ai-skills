@@ -23,12 +23,10 @@ export function deleteCookie(name) {
 
 const CONSENT_KEYS = {
   us: "us_ng_cookie_consent",
-  india: "in_bl_dpdp_consent",
 };
 
 export function vendorConsentGranted(regionId) {
-  if (regionId === "global") return vendorConsentGranted("us") || vendorConsentGranted("india");
-  const saved = readRegionConsent(CONSENT_KEYS[regionId]);
+  const saved = readRegionConsent(CONSENT_KEYS[regionId] || CONSENT_KEYS.us);
   if (!saved?.choices) return false;
   return Boolean(saved.choices.analytics || saved.choices.outreach || saved.choices.marketing);
 }

@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { Link, NavLink, useNavigate } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { Globe, Menu, X } from "lucide-react";
-import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
+import { Menu, X } from "lucide-react";
+import { regionHref } from "../../regions.js";
 import { deployedAtLabel, getBuildMeta } from "../../utils/formatters.js";
 
 const NAV_STYLES = {
@@ -16,17 +16,6 @@ const NAV_STYLES = {
     idleLink: "text-slate-600 hover:bg-sky-50 hover:text-sky-900",
     mobileBg: "bg-white border-t border-sky-100",
     mobileBtn: "border-sky-200 bg-sky-50 text-sky-900",
-  },
-  india: {
-    barBg: "bg-emerald-950 text-emerald-100 border-b border-emerald-800/40",
-    selectCls: "border-emerald-700 bg-emerald-900 text-white",
-    headerCls: "bg-white/95 border-b border-emerald-100 text-slate-900 backdrop-blur-md",
-    brandAccent: "text-emerald-600",
-    badgeCls: "bg-sky-50 text-sky-700 border border-sky-200",
-    activeLink: "bg-emerald-600 text-white shadow-sm",
-    idleLink: "text-slate-600 hover:bg-emerald-50 hover:text-emerald-900",
-    mobileBg: "bg-white border-t border-emerald-100",
-    mobileBtn: "border-emerald-200 bg-emerald-50 text-emerald-900",
   },
 };
 
@@ -51,41 +40,15 @@ export function BuildMeta({ className = "opacity-90" }) {
 }
 
 export function CountryNav({ region, navItems, logoIcon }) {
-  const navigate = useNavigate();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const theme = NAV_STYLES[region.id] || NAV_STYLES.us;
-
-  function handleRegionChange(event) {
-    const val = event.target.value;
-    if (val === "global") {
-      navigate("/global");
-      return;
-    }
-    rememberRegion(val);
-    navigate(regionHref(val, "/"));
-  }
+  const theme = NAV_STYLES.us;
 
   return (
     <header className={`sticky top-0 z-40 ${theme.headerCls}`}>
       {/* Top utility strip: Region dropdown + Last deployment time */}
       <div className={theme.barBg}>
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-xs sm:px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2">
-            <Globe className="h-3.5 w-3.5 opacity-80" aria-hidden="true" />
-            <select
-              aria-label="Region"
-              value={region.id}
-              onChange={handleRegionChange}
-              className={`rounded-lg border px-2.5 py-0.5 text-xs font-medium outline-none ${theme.selectCls}`}
-            >
-              <option value="global">Global Portal</option>
-              {REGIONS.map((item) => (
-                <option key={item.id} value={item.id}>
-                  {item.flag} {item.name} ({item.currency})
-                </option>
-              ))}
-            </select>
-          </div>
+          <span className="font-semibold">{region.flag} {region.name}</span>
           <BuildMeta />
         </div>
       </div>
