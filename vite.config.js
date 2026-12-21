@@ -1,3 +1,4 @@
+import { execSync } from 'node:child_process'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
@@ -33,13 +34,27 @@ function seoDev() {
   }
 }
 
+function readGit(cmd, fallback = 'unknown') {
+  try {
+    return execSync(cmd, { encoding: 'utf8' }).trim() || fallback
+  } catch {
+    return fallback
+  }
+}
+
 // https://vite.dev/config/
 const deployedAt = new Date().toISOString()
+const buildBranch = process.env.CF_PAGES_BRANCH || readGit('git rev-parse --abbrev-ref HEAD')
+const buildCommitId = (process.env.CF_PAGES_COMMIT_SHA || readGit('git rev-parse --short HEAD')).slice(0, 7)
+const buildCommitMsg = readGit('git log -1 --pretty=%s')
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), seoDev()],
   define: {
     __DEPLOYED_AT__: JSON.stringify(deployedAt),
+    __BUILD_BRANCH__: JSON.stringify(buildBranch),
+    __BUILD_COMMIT_ID__: JSON.stringify(buildCommitId),
+    __BUILD_COMMIT_MSG__: JSON.stringify(buildCommitMsg),
   },
   build: {
     rolldownOptions: {

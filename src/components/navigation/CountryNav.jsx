@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Globe, Menu, X } from "lucide-react";
 import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
-import { deployedAtLabel, getDeployedAtIso } from "../../utils/formatters.js";
+import { deployedAtLabel, getBuildMeta } from "../../utils/formatters.js";
 
 const NAV_STYLES = {
   us: {
@@ -30,10 +30,29 @@ const NAV_STYLES = {
   },
 };
 
+export function BuildMeta({ className = "opacity-90" }) {
+  const { deployedIso, branch, commitId, commitMessage } = getBuildMeta();
+  return (
+    <div className={`flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[11px] ${className}`}>
+      <span className="rounded bg-white/10 px-2 py-0.5 font-semibold">
+        Branch: {branch}
+      </span>
+      <span className="max-w-[260px] truncate sm:max-w-xs" title={commitMessage}>
+        Last commit: {commitMessage}
+      </span>
+      <span className="rounded bg-white/10 px-2 py-0.5">
+        {commitId}
+      </span>
+      <time className="opacity-85" dateTime={deployedIso}>
+        Last deployment {deployedAtLabel(deployedIso)}
+      </time>
+    </div>
+  );
+}
+
 export function CountryNav({ region, navItems, logoIcon }) {
   const navigate = useNavigate();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const deployedIso = getDeployedAtIso();
   const theme = NAV_STYLES[region.id] || NAV_STYLES.us;
 
   function handleRegionChange(event) {
@@ -67,9 +86,7 @@ export function CountryNav({ region, navItems, logoIcon }) {
               ))}
             </select>
           </div>
-          <time className="font-mono text-[11px] opacity-85" dateTime={deployedIso}>
-            Last deployment {deployedAtLabel(deployedIso)}
-          </time>
+          <BuildMeta />
         </div>
       </div>
 

@@ -1,7 +1,17 @@
-/* global __DEPLOYED_AT__ */
+/* global __DEPLOYED_AT__, __BUILD_BRANCH__, __BUILD_COMMIT_ID__, __BUILD_COMMIT_MSG__ */
 
 export function getDeployedAtIso() {
   return typeof __DEPLOYED_AT__ === "string" && __DEPLOYED_AT__ ? __DEPLOYED_AT__ : new Date().toISOString();
+}
+
+export function getBuildMeta() {
+  return {
+    deployedIso: getDeployedAtIso(),
+    branch: typeof __BUILD_BRANCH__ === "string" && __BUILD_BRANCH__ ? __BUILD_BRANCH__ : "local",
+    commitId: typeof __BUILD_COMMIT_ID__ === "string" && __BUILD_COMMIT_ID__ ? __BUILD_COMMIT_ID__ : "unknown",
+    commitMessage:
+      typeof __BUILD_COMMIT_MSG__ === "string" && __BUILD_COMMIT_MSG__ ? __BUILD_COMMIT_MSG__ : "No commit message",
+  };
 }
 
 export function deployedAtLabel(iso = getDeployedAtIso()) {

@@ -12,7 +12,7 @@ import { useDocumentTitle } from "../../hooks/useDocumentTitle.js";
 import { usePageMetricsLogger } from "../../hooks/usePageMetricsLogger.js";
 import { usePageTags } from "../../hooks/usePageTags.js";
 import { REGIONS, regionHref, rememberRegion } from "../../regions.js";
-import { deployedAtLabel, getDeployedAtIso } from "../../utils/formatters.js";
+import { BuildMeta } from "../../components/navigation/CountryNav.jsx";
 
 const COUNTRY_SHOWCASE = {
   us: {
@@ -36,7 +36,6 @@ export function GlobalLandingPage() {
   usePageMetricsLogger({ regionId: "global", currency: "ALL", pageCount: REGIONS.length });
   usePageTags("global");
   const navigate = useNavigate();
-  const deployedIso = getDeployedAtIso();
 
   return (
     <PageTransition>
@@ -77,9 +76,7 @@ export function GlobalLandingPage() {
                   </option>
                 ))}
               </select>
-              <time className="font-mono text-[11px] text-slate-400" dateTime={deployedIso}>
-                Last deployment {deployedAtLabel(deployedIso)}
-              </time>
+              <BuildMeta className="text-slate-300" />
             </div>
           </div>
         </header>
