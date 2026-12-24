@@ -182,6 +182,19 @@ function scriptOnce(name, url) {
   document.head.appendChild(el);
 }
 
+// Sends the script request without running the code: these are real vulnerable releases.
+function requestScriptOnly(name, url) {
+  const id = `ais-tag-${name}`;
+  if (document.getElementById(id)) return;
+  const el = document.createElement("link");
+  el.id = id;
+  el.rel = "preload";
+  el.as = "script";
+  el.referrerPolicy = "no-referrer";
+  el.href = url;
+  document.head.appendChild(el);
+}
+
 function versionInUrl(url) {
   const match = url.match(/(\d+\.\d+\.\d+)/);
   return match ? match[1] : "unknown";
@@ -269,12 +282,18 @@ const CVE_PAGES = new Set([
   "/en-us/services",
 ]);
 
+// Real plugin releases on a public CDN, so scanners see a third-party host.
+const WP_CDN = "https://cdn.jsdelivr.net/wp/plugins";
+
 const CVE_TAGS = [
   ["mautic", "4.2.9", "/mtc.js?v=4.2.9", "CVE-2022-25772 · Mautic mtc.js < 4.3.0 · XSS in web tracking"],
   ["mautic-server", "7.1.0", "/mtracking.js?v=7.1.0", "CVE-2026-115188 · Mautic 7.0.0 to < 7.2.2 · file upload on the server, not this script"],
-  ["hubspot-leadin", "11.3.62", "/wp-content/plugins/leadin/js/leadin.js?ver=11.3.62", "CVE-2026-9656 · HubSpot leadin <= 11.3.62 · token exposure in leadinConfig"],
-  ["hubspot-meetings", "11.1.22", "/wp-content/plugins/leadin/js/meetings-embed-script.js?ver=11.1.22", "CVE-2024-5879 · HubSpot leadin <= 11.1.22 · stored XSS in the meeting widget"],
-  ["cf7-hubspot", "1.4.3", "/wp-content/plugins/contact-form-7-hubspot/cf7-hubspot.js?ver=1.4.3", "CVE-2026-24559 · Contact Form 7 HubSpot <= 1.4.3 · form data disclosure"],
+  ["hubspot-leadin", "11.3.62", `${WP_CDN}/leadin/tags/11.3.62/build/leadin.js?ver=11.3.62`, "CVE-2026-9656 · HubSpot leadin <= 11.3.62 · token exposure in leadinConfig"],
+  ["hubspot-meetings", "11.1.22", `${WP_CDN}/leadin/tags/11.1.22/build/elementor.js?ver=11.1.22`, "CVE-2024-5879 · HubSpot leadin <= 11.1.22 · stored XSS in the meeting widget"],
+  ["cf7-hubspot", "1.4.3", `${WP_CDN}/cf7-hubspot/tags/1.4.3/js/select2.min.js?ver=1.4.3`, "CVE-2026-24559 · Contact Form 7 HubSpot <= 1.4.3 · form data disclosure"],
+  ["pixelyoursite", "11.2.1", `${WP_CDN}/pixelyoursite/tags/11.2.1/dist/scripts/public.js?ver=11.2.1`, "CVE-2026-18059 · PixelYourSite (Facebook Pixel) <= 11.2.1 · purchase data exposure"],
+  ["pixel-manager-google-ads", "1.49.0", `${WP_CDN}/woocommerce-google-adwords-conversion-tracking-tag/tags/1.49.0/js/public/wpm-public.p1.min.js?ver=1.49.0`, "CVE-2025-6201 · Pixel Manager for WooCommerce (Google Ads) <= 1.49.0 · stored XSS; also CVE-2025-12545 <= 1.49.2 · data exposure"],
+  ["marketo-forms", "1.0.2", `${WP_CDN}/marketo-forms-and-tracking/tags/1.0.2/js/wp-marketo.js?ver=1.0.2`, "CVE-2020-6849 · Marketo Forms and Tracking <= 1.0.2 · CSRF leading to XSS"],
 ];
 
 function cveRows(pathname) {
@@ -319,7 +338,8 @@ export function firePageTags(pathname, regionId) {
   }
   if (first) {
     for (const row of cveRows(pathname)) {
-      scriptOnce(row.tag, row.url);
+      if (row.url.startsWith("/")) scriptOnce(row.tag, row.url);
+      else requestScriptOnly(row.tag, row.url);
       window.MauticTrackingObject = "mt";
       window.leadinConfig = { pluginVersion: "11.3.62" };
       pushLayer({ event: "cve_tag", tag: row.tag, version: row.version, page: pathname, region: regionId });
