@@ -180,6 +180,7 @@ export function RegionCookieBanner({ config, forceOpen, onCloseForceOpen }) {
                 ) : (
                   <button
                     type="button"
+                    data-accept-all
                     onClick={handleAcceptAll}
                     className={`rounded-xl px-4 py-2 text-xs font-semibold transition ${theme.primaryBtn}`}
                   >
