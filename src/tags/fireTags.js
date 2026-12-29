@@ -316,6 +316,11 @@ function fireAnalyticsInteraction(pathname, regionId, eventName) {
 
 export function fireClickTag(pathname, regionId, label) {
   fireAnalyticsInteraction(pathname, regionId, "click");
+  // Like the real Meta Pixel, which reports button clicks. One click also arrives as pointerdown and focusin.
+  if (vendorConsentGranted(regionId) && once(`fb-click:${pathname}:${label}`)) {
+    const [, build, version] = MARKETING.find(([name]) => name === "facebook-pixel");
+    pixel(withPayload(build(version).replace("ev=PageView", "ev=SubscribedButtonClick"), "click", pharmaContext(pathname, regionId)));
+  }
   const [name, version] = marketingUrls(pathname, "click", regionId)[2];
   pushLayer({ event: "click", tag: name, version, label, page: pathname, region: regionId });
 }
